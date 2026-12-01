@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T15:59:44Z",
-  "source_commit": "81d592f",
+  "generated_at": "2026-12-01T06:04:13Z",
+  "source_commit": "9eb62e9",
   "default_preset": "equal",
   "default_floor": 0,
   "floors": [
@@ -450,8 +450,8 @@
     },
     "1": {
       "floor": 1,
-      "n_total": 1277,
-      "n_stocks": 1212,
+      "n_total": 1275,
+      "n_stocks": 1210,
       "n_etf": 65,
       "sectors": [
         "",
