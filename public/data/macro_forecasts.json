@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:36:16",
+  "generated_at": "2026-12-04T22:48:56",
   "consensus": {
     "metrics": [
       "gdp",
@@ -27,21 +27,6 @@
       "2027"
     ],
     "forecasters": [
-      {
-        "id": "worldbank_gep",
-        "name": "World Bank (GEP)",
-        "kind": "official",
-        "live": true,
-        "as_of": "2026-06",
-        "source": "World Bank Data360 WB_GEP",
-        "url": "https://data360.worldbank.org/en/dataset/WB_GEP",
-        "notes": "GEP publishes GDP growth forecasts (no CPI/unemployment in this dataset).",
-        "values": {
-          "gdp": {
-            "2026": 2.0
-          }
-        }
-      },
       {
         "id": "wells_fargo_ii",
         "name": "Wells Fargo Inv. Institute",
@@ -212,15 +197,6 @@
   },
   "dot_plot": null,
   "sources": [
-    {
-      "id": "worldbank_gep",
-      "name": "World Bank (GEP)",
-      "as_of": "2026-06",
-      "live": true,
-      "source": "World Bank Data360 WB_GEP",
-      "url": "https://data360.worldbank.org/en/dataset/WB_GEP",
-      "kind": "official"
-    },
     {
       "id": "wells_fargo_ii",
       "name": "Wells Fargo Inv. Institute",
