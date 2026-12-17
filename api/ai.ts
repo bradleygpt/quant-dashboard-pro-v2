@@ -147,7 +147,6 @@ export default async function handler(req: Request) {
     d.analysts ? `Analyst set — ${d.analysts}` : "",
     d.fv?.value ? `Fair value $${d.fv.value}: the stock trades ${d.fv.premium || "?"} ${d.fv.direction || ""} fair value — verdict ${d.fv.verdict || "?"}.` : "",
     d.qbp ? `Quant buy-point signal: ${d.qbp}.` : "",
-    d.books ? `Live strategy books — ${d.books}.` : "",
     q0 ? `Reported quarter ${q0.date}: revenue ${q0.rev} YoY, earnings ${q0.earn} YoY, gross margin ${q0.gross || "—"}, operating margin ${q0.oper || "—"}, net margin ${q0.net || "—"}.` : "",
     q1 ? `Prior quarter ${q1.date}: revenue ${q1.rev} YoY, earnings ${q1.earn} YoY.` : "",
     kind === "thesis" && d.quarters && d.quarters.length > 2

@@ -44,35 +44,12 @@ async function sha256hex16(s: string): Promise<string> {
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
 }
 
-// Live-book membership from the same artifacts the strategies table reads
-// (c78q.json latest LIVE target; aristeia current_holdings). Module-cached.
-interface LiveBooks { c78q?: { rows: string[]; as_of?: string }; ari?: { rows: string[]; as_of?: string } }
-let booksCache: LiveBooks | null = null;
-let booksInflight: Promise<LiveBooks> | null = null;
-async function loadBooks(): Promise<LiveBooks> {
-  if (booksCache) return booksCache;
-  if (!booksInflight) {
-    booksInflight = Promise.all([
-      loadDataJSON<any>("c78q.json"),
-      loadDataJSON<any>("aristeia_strategy.json"),
-    ]).then(([c, a]) => {
-      const out: LiveBooks = {};
-      const t = c?.target;
-      if (t?.book_type === "live") out.c78q = { rows: (t.rows || []).map((r: any) => r.ticker), as_of: t.as_of };
-      const ch = a?.current_holdings;
-      if (ch?.book_type === "live") out.ari = { rows: ch.tickers || [], as_of: ch.as_of };
-      booksCache = out;
-      return out;
-    });
-  }
-  return booksInflight;
-}
-async function booksFor(ticker: string): Promise<BookRef[]> {
-  const b = await loadBooks();
-  const out: BookRef[] = [];
-  if (b?.c78q?.rows.includes(ticker)) out.push({ book: "c78q", label: "Katalepsis", as_of: b.c78q.as_of });
-  if (b?.ari?.rows.includes(ticker)) out.push({ book: "aristeia", label: "Aristeia", as_of: b.ari.as_of });
-  return out;
+// Strategy-book membership REMOVED 2026-12-17: every Akribeia strategy sleeve is retired,
+// so no book exists to be a member of. This used to load c78q.json and
+// aristeia_strategy.json; it now reads no strategy file. Kept as a function so the
+// snapshot hash stays computed the same way (an empty book list).
+async function booksFor(_ticker: string): Promise<BookRef[]> {
+  return [];
 }
 
 // Compact DATA blob for the edge function — same pre-formatted style as the AI
@@ -200,24 +177,15 @@ export default function ThesisPanel({ ticker, row, rows, td, qhist }: { ticker: 
   const upToDate = !!thesis && thesis.source === "gemini-live" && !!curHash && thesis.snapshot_hash === curHash;
 
   return (
-    <Card title="Investment Thesis" sub="Bull and bear cases generated on demand (Gemini) from this ticker's current dossier snapshot — scores, multiples, margins, quarterly history, fair value, buy point, live-book membership. Validated before render: pillars must cite dossier numbers, each side names its own falsifiers, and the crux is what the two cases actually disagree on. Works for any scored ticker.">
+    <Card title="Investment Thesis" sub="Bull and bear cases generated on demand (Gemini) from this ticker's current dossier snapshot — scores, multiples, margins, quarterly history, fair value, buy point. Validated before render: pillars must cite dossier numbers, each side names its own falsifiers, and the crux is what the two cases actually disagree on. Works for any scored ticker.">
       {thesis ? (
         <>
           <div className="mb-2 flex flex-wrap items-center gap-2 text-[11px] text-mute">
             <span>generated {thesis.generated_at?.slice(0, 10)}</span>
             <span>· {thesis.source === "gemini-live" ? "gemini-live" : `seed (${(thesis.generator || "claude-code").split(" ")[0]})`}</span>
             <span>· snapshot {thesis.snapshot_hash}</span>
-            {/* book provenance AT SNAPSHOT TIME (S5): what the live books were when this
-                was written — never reconstructed later. Canonical strategy labels. */}
-            {thesis.books?.map((b) => (
-              <span key={b.book} className="rounded border px-1.5 py-0.5 font-semibold"
-                style={{ color: SEM.link, borderColor: SEM.link }}>
-                {b.label ?? b.book} book{b.as_of ? ` · as of ${b.as_of}` : ""}
-              </span>
-            ))}
-            {thesis.books && thesis.books.length === 0 && (
-              <span className="rounded border border-line px-1.5 py-0.5">off-book at writing</span>
-            )}
+            {/* Strategy-book chips removed 2026-12-17: every strategy sleeve is retired, so
+                a thesis no longer shows which sleeve book held the ticker. */}
             {aging && (
               <span className="rounded border px-1.5 py-0.5 font-semibold" style={{ color: SEM.warn, borderColor: SEM.warn }}>
                 DATED — {aging}

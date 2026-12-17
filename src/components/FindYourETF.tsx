@@ -6,7 +6,6 @@ import { loadDataJSON } from "../lib/data";
 // ranked by how many of your names they hold + how much of the ETF those names are. Reads the
 // fresh holdings (etf_holdings.json, issuer-CSV/yfinance, today's data; no stale N-PORT).
 const BASE = `${import.meta.env.BASE_URL}data`;
-const BASKET_71 = ["MU", "EIX", "FISV", "RKLB", "MXL", "AKAM", "INSW", "MTZ", "MOS", "DECK", "TPR", "IREN", "STX", "VIAV", "VSAT"];
 
 interface Holding { t: string; w: number }
 interface EtfRow { name: string; source: string; as_of: string; weights_suspect?: boolean; holdings: Holding[] }
@@ -71,8 +70,6 @@ export default function FindYourETF() {
           />
           <button onClick={() => run(input.split(/[\s,]+/))}
             className="rounded-md bg-cta px-3 py-1.5 text-sm font-semibold text-white hover:brightness-110">Find ETFs</button>
-          <button onClick={() => { setInput(BASKET_71.join(", ")); run(BASKET_71); }}
-            className="rounded-md border border-line px-3 py-1.5 text-sm text-link/75 hover:bg-hover">Load 7/1 basket</button>
         </div>
         {submitted.length > 0 && (
           <div className="mt-2 text-xs text-mute">Query ({submitted.length}): {submitted.join(", ")}</div>

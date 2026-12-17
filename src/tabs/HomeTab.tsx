@@ -112,8 +112,8 @@ export default function HomeTab() {
         </div>
       )}
 
-      {/* 1. Pullback Pressure Index (c78q — faithful port of pullback_pressure_index.py) */}
-      <Card title="Pullback Pressure Index (PPI)" sub={`Market STRESS readout — 7 weighted components (live SPY/VIX/VVIX + baked-universe breadth). ${PPI_VERDICT} Full breakdown in Strategies → Katalepsis.`}>
+      {/* 1. Pullback Pressure Index (faithful port of pullback_pressure_index.py) */}
+      <Card title="Pullback Pressure Index (PPI)" sub={`Market STRESS readout — 7 weighted components (live SPY/VIX/VVIX + baked-universe breadth). ${PPI_VERDICT}`}>
         {ppiFeed.status === "loading" ? <Spinner label="Loading market stress…" /> :
          !ppi ? <Unavailable what="PPI inputs" detail="Needs live SPY/VIX/VVIX from /api/ppi (deployed app only)." /> : (
           <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">

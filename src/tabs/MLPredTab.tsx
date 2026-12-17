@@ -155,8 +155,8 @@ export default function MLPredTab() {
           The 12-month score is a <span className="text-ink-2">percentile ranking</span> of relative attractiveness across the
           universe — <span className="text-ink-2">not an expected return or price target</span>. The ensemble's raw return outputs
           are mechanically conservative (regression toward the mean compresses them to a fraction of what real annual winners do),
-          so magnitudes carry no information; the cross-sectional ranking is the validated output and is what the Pronoia sleeve
-          trades. {data?.streams_present?.length ?? 0} streams active
+          so magnitudes carry no information; the cross-sectional ranking is the validated output.
+          {" "}{data?.streams_present?.length ?? 0} streams active
           ({(data?.streams_present ?? []).filter((s) => s !== "n_streams").join(", ") || "loading"}). P(beat) is the separate
           binary classifier's probability of outperforming over 12 months (c78q posterior). The 1-month and 3-month horizons are
           excluded — neither validated as signal once training-label leakage was fenced out (2026-08-10).

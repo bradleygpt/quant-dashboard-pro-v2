@@ -9,27 +9,24 @@ import { fetchData } from "../lib/data";
 export interface SystemStatus {
   bake: { fresh: boolean; at: string };
   engines: {
-    binary: { current: boolean; asOf: string | null };
     return: { current: boolean; asOf: string | null };
   };
   ppi: { score: number; level: string };
-  c78q: { pnl: number | null; nextRebalance: string | null };
   market: { state: MarketStateKey };
 }
 
 export type MarketStateKey = "rth" | "pre" | "after" | "closed";
 
 // Fallback only — overwritten at runtime by /data/system_status.json. Seeded
-// with the last-known real values (PPI from the c78q computation, pnl null)
-// so even a failed fetch never resurrects the old fake PPI 55 / +2.3% P&L.
+// with the last-known real values so even a failed fetch never resurrects the
+// old fake PPI 55 / +2.3% P&L. (The c78q / Katalepsis fields were removed
+// 2026-12-17: every strategy sleeve is retired.)
 export const SYSTEM_STATUS: SystemStatus = {
   bake: { fresh: true, at: "2026-06-13T16:00:00" },
   engines: {
-    binary: { current: false, asOf: "2026-05-29" },
     return: { current: true, asOf: "2026-06-05" },
   },
   ppi: { score: 50.8, level: "ELEVATED" },
-  c78q: { pnl: null, nextRebalance: "2026-07-01" },
   market: { state: "closed" },
 };
 
@@ -80,10 +77,6 @@ export async function loadSystemStatus(): Promise<SystemStatus> {
         at: j?.bake?.at ?? SYSTEM_STATUS.bake.at,
       },
       engines: {
-        binary: {
-          current: j?.engines?.binary?.current ?? false,
-          asOf: j?.engines?.binary?.asOf ?? null,
-        },
         return: {
           current: j?.engines?.return?.current ?? false,
           asOf: j?.engines?.return?.asOf ?? null,
@@ -92,10 +85,6 @@ export async function loadSystemStatus(): Promise<SystemStatus> {
       ppi: {
         score: j?.ppi?.score ?? SYSTEM_STATUS.ppi.score,
         level: j?.ppi?.level ?? SYSTEM_STATUS.ppi.level,
-      },
-      c78q: {
-        pnl: j?.c78q?.pnl ?? null,
-        nextRebalance: j?.c78q?.nextRebalance ?? null,
       },
       market: { state: MARKET_KEYS.includes(mk) ? mk : SYSTEM_STATUS.market.state },
     };
@@ -163,9 +152,10 @@ export function computeChaos(s: SystemStatus = SYSTEM_STATUS): number {
 export const ERA = (chaos: number) => (chaos < 0.5 ? "STABLE ERA" : "CHAOTIC ERA");
 
 // ----- The planets = the app's tabs ------------------------------------------
-// band: 0 inner (strategies), 1 middle (instruments), 2 outer (context),
+// band: 0 inner (portfolios + predictions), 1 middle (instruments), 2 outer (context),
 // 3 far satellites (folded Pundit / ETF / Help so the outer ring never crowds).
-// c78q is the brightest INNER planet — it is downstream of MLPred, not a pillar.
+// The Strategies flagship planet (Katalepsis +4) was removed 2026-12-17: every
+// strategy sleeve is retired.
 
 export interface PlanetDef {
   /** maps to a real tab id in the registry, for the mock fly-to nav. */
@@ -187,23 +177,13 @@ export interface PlanetDef {
   speed: number;
   /** render as a thin ring instead of a sphere (AI Bubble Watch). */
   ring?: boolean;
-  /** brightest inner planet — a self-lit accent body (c78q). */
+  /** brightest inner planet — a self-lit accent body (none since 2026-12-17). */
   flagship?: boolean;
-}
-
-// c78q P&L is null until a live mark exists, so the flagship shows its deploy
-// state + next rebalance rather than a fabricated return. PPI / mlpred-as-of
-// come from the live status too.
-function c78qStatus(s: SystemStatus): string {
-  const rebal = mmdd(s.c78q.nextRebalance);
-  if (s.c78q.pnl == null) return `deployed · rebal ${rebal}`;
-  return `P&L ${s.c78q.pnl >= 0 ? "+" : ""}${s.c78q.pnl.toFixed(1)}% · rebal ${rebal}`;
 }
 
 export function buildPlanets(s: SystemStatus = SYSTEM_STATUS): PlanetDef[] {
   return [
-  // inner band — strategies. Katalepsis (c78q) is the flagship; it now lives inside the Strategies tab.
-  { tabId: "strategies", name: "Strategies · Katalepsis +4", accent: "#00C805", status: c78qStatus(s), band: 0, phase: 0.2, size: 0.50, ecc: 0.10, incl: 0.05, speed: 1.00, flagship: true },
+  // inner band
   { tabId: "mlpred", name: "Project Prolepsis (ML Predictions)", accent: "#5BA8FF", status: `targets ${s.engines.return.current ? "current" : "stale"} · ${mmdd(s.engines.return.asOf)}`, band: 0, phase: 1.9, size: 0.42, ecc: 0.14, incl: -0.08, speed: 0.92 },
   { tabId: "quantport", name: "Quant Portfolio", accent: "#7FB0FF", status: "12 holds · drift 0.4%", band: 0, phase: 3.5, size: 0.50, ecc: 0.08, incl: 0.10, speed: 0.86 },
   { tabId: "portfolio", name: "Your Portfolio", accent: "#FF9800", status: "watchlist · 8 tickers", band: 0, phase: 5.1, size: 0.44, ecc: 0.12, incl: -0.04, speed: 0.80 },

@@ -32,7 +32,6 @@ const rule = "h-px w-full bg-gradient-to-r from-[#1E2632] to-transparent";
 export default function Hud(props: Props) {
   const { chaos, setChaos, resetChaos, marketKey, setMarketKey, era, status, suns, hover, sunHover, onExit } = props;
   const s = status;
-  const pnl = s.c78q.pnl; // null when no honest live mark exists
 
   // On the daylight (Market Open) background the light HUD ink would wash out, so
   // each cluster gets a translucent dark scrim that keeps the existing palette
@@ -61,7 +60,7 @@ export default function Hud(props: Props) {
         </div>
       </div>
 
-      {/* ---------- status strip (top-right): pipeline/PPI/c78q ---------- */}
+      {/* ---------- status strip (top-right): pipeline/PPI ---------- */}
       <div className={`absolute right-6 top-5 text-right ${scrim}`}>
         <div className="flex justify-end gap-6 tabular-nums">
           {/* pipeline freshness from the shared AsOf thresholds (bake vintage age), not the
@@ -73,11 +72,7 @@ export default function Hud(props: Props) {
             return <Stat label="PIPELINE" value={v} tone={tone} />;
           })()}
           <Stat label="PPI" value={`${s.ppi.score} ${s.ppi.level}`} tone="#FF9800" />
-          {pnl == null ? (
-            <Stat label="KATALEPSIS" value="DEPLOYED" tone="#9CA7BB" />
-          ) : (
-            <Stat label="KATALEPSIS P&L" value={`${pnl >= 0 ? "+" : ""}${pnl.toFixed(1)}%`} tone={pnl >= 0 ? "#00C805" : "#FF5722"} />
-          )}
+          {/* KATALEPSIS stat removed 2026-12-17: every strategy sleeve is retired. */}
         </div>
         <div className="mt-3 ml-auto w-56">
           <div className={rule} style={{ transform: "scaleX(-1)" }} />

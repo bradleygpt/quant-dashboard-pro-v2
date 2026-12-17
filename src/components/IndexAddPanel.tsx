@@ -8,7 +8,6 @@ import { INK, SEM } from "../theme";
 // Nasdaq-100, with the estimated PASSIVE-BUY impact (the "index effect" — often a bigger, more
 // mechanical move than PEAD). Rules-gated eligibility; committee discretion is NOT modeled.
 const BASE = `${import.meta.env.BASE_URL}data`;
-const BASKET_71 = new Set(["MU", "EIX", "FISV", "RKLB", "MXL", "AKAM", "INSW", "MTZ", "MOS", "DECK", "TPR", "IREN", "STX", "VIAV", "VSAT"]);
 
 interface Cand { ticker: string; name: string; sector: string; mktcap_b: number; country?: string; exchange?: string;
   index_weight_bps: number; passive_buy_usd_b: number; adv_days: number | null; quant_rating?: string }
@@ -37,7 +36,6 @@ function Table({ rows, index }: { rows: Cand[]; index: string }) {
               <tr key={c.ticker} className="border-t border-line-faint hover:bg-panel">
                 <td className="px-3 py-1.5 font-semibold">
                   {known ? <button onClick={() => goToDetail(c.ticker)} className="text-link hover:underline">{c.ticker}</button> : <span className="text-link/75">{c.ticker}</span>}
-                  {BASKET_71.has(c.ticker) && <span title="In your 7/1 strategy book" className="ml-1.5 rounded-sm bg-pos/10 px-1 py-0.5 text-[9px] font-semibold uppercase text-pos-soft ring-1 ring-pos/35">book</span>}
                 </td>
                 <td className="px-3 py-1.5 text-ink-2">{c.name}</td>
                 <td className="px-3 py-1.5 text-ink-3">{c.sector}</td>

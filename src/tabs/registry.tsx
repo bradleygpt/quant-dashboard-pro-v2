@@ -22,7 +22,6 @@ const PunditViewsTab = lazy(() => import("./PunditViewsTab"));
 const DoppelgangerTab = lazy(() => import("./DoppelgangerTab"));
 const MLPredTab = lazy(() => import("./MLPredTab"));
 const AiBubbleWatchTab = lazy(() => import("./AiBubbleWatchTab"));
-const StrategiesTab = lazy(() => import("./StrategiesTab"));
 const ThesisEngineTab = lazy(() => import("./ThesisEngineTab"));
 
 export interface TabDef {
@@ -56,7 +55,6 @@ export const TABS: TabDef[] = [
   { id: "doppel", label: "✨ Doppelganger", component: DoppelgangerTab },
   { id: "screener", label: "📋 Quant Screener", component: ScreenerTab },
   { id: "mlpred", label: "Project Prolepsis (ML Predictions)", component: MLPredTab },
-  { id: "strategies", label: "📈 Strategies", component: StrategiesTab },
   { id: "sectors", label: "Sector Overview", component: SectorTab },
   { id: "crypto", label: "₿ Crypto", component: CryptoTab },
   { id: "aibubble", label: "🫧 AI Bubble Watch", component: AiBubbleWatchTab },

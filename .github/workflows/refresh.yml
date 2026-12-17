@@ -59,8 +59,11 @@ jobs:
         run: |
           mkdir -p public/data
           cp -r source/web/public/data/. public/data/
-          # NOTE: no rm -rf. c78q.json, ai_deals.json, and MLPred files are baked
-          # locally from quant-historical (unavailable in CI) and must NOT be deleted.
+          # NOTE: no rm -rf. ai_deals.json and MLPred files are baked locally from
+          # quant-historical (unavailable in CI) and must NOT be deleted. (The strategy
+          # sleeve files - c78q.json, *_strategy.json, the paper track and their
+          # aggregates - were deleted 2026-12-17: every sleeve is retired. This copy never
+          # deletes, and the bake does not write them, so they stay gone.)
           # This overlays CI-baked files only, preserving locally-committed data.
           # OPTION B: preserve the committed jsDelivr `blob` pointer. The freshly-baked
           # freshness_manifest.json has NO blob section (bulk data now lives in the
