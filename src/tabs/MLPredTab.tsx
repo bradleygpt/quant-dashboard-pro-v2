@@ -21,7 +21,9 @@ interface MLRow {
   pred_12m_rank: number | null;
   /** legacy payloads (pre 2026-08-10 bake) carry the return-space level here */
   pred_12m?: number | null;
-  c78q_post: number | null; c78q_rank: number | null; c78q_top8: number;
+  /** P(beat): the c78q classifier's probability that the next 21 trading days' return is in the
+   *  top 22% of the universe, and its rank (1 = highest). Null = no value: shown as a dash. */
+  c78q_post: number | null; c78q_rank: number | null;
   n_active: number;
   rsi14: number | null; rsi2: number | null;
   ret_5d: number | null; ret_21d: number | null; ret_63d: number | null; ret_252d: number | null;
@@ -32,6 +34,8 @@ interface MLRow {
 interface MLPred {
   generated_at?: string;
   effective_date?: string;
+  /** the date of the P(beat) values (normally = effective_date; older if its monthly step failed) */
+  c78q_as_of?: string | null;
   n?: number;
   streams_present?: string[];
   rows: MLRow[];
@@ -55,6 +59,9 @@ export function fmtPercentile(rank: number): string {
   return `${v}${suffix}`;
 }
 
+const PBEAT_EXPLAINER =
+  "P(beat): the c78q classifier's probability that the next 21 trading days' return lands in the top 22% of the " +
+  "universe. Research column only: no portfolio, no basket. A dash means no value for that ticker.";
 const RANKING_EXPLAINER =
   "Relative-attractiveness ranking, not an expected return. The ensemble's raw return " +
   "outputs are mechanically conservative (regression toward the mean compresses the " +
@@ -157,9 +164,14 @@ export default function MLPredTab() {
           are mechanically conservative (regression toward the mean compresses them to a fraction of what real annual winners do),
           so magnitudes carry no information; the cross-sectional ranking is the validated output.
           {" "}{data?.streams_present?.length ?? 0} streams active
-          ({(data?.streams_present ?? []).filter((s) => s !== "n_streams").join(", ") || "loading"}). P(beat) is the separate
-          binary classifier's probability of outperforming over 12 months (c78q posterior). The 1-month and 3-month horizons are
+          ({(data?.streams_present ?? []).filter((s) => s !== "n_streams").join(", ") || "loading"}). P(beat) is a separate
+          binary classifier's probability that the stock's next 21 trading days' return lands in the top 22% of this universe
+          (c78q posterior), <span className="text-ink-2">as of {data?.c78q_as_of ?? "—"}</span>: a research column, not a
+          recommendation; a dash means no value for that ticker. The 1-month and 3-month return horizons are
           excluded — neither validated as signal once training-label leakage was fenced out (2026-08-10).
+          {data?.c78q_as_of && data?.effective_date && data.c78q_as_of !== data.effective_date && (
+            <span style={{ color: SEM.warnHot }}> P(beat) is older than the rankings beside it ({data.c78q_as_of} vs {data.effective_date}).</span>
+          )}
         </p>
       </div>
 
@@ -198,7 +210,7 @@ function RankingsBlock({ data }: { data: MLPred }) {
       </div>
 
       <Card title={`Top ${n} — 12-Month ML Ranking`}
-            sub={`Highest-ranked names as of ${data.effective_date}. ${RANKING_EXPLAINER}`}>
+            sub={`Highest-ranked names as of ${data.effective_date}; P(beat) as of ${data.c78q_as_of ?? "—"}. ${RANKING_EXPLAINER}`}>
         <PredTable rows={top} />
       </Card>
 
@@ -217,7 +229,7 @@ function PredTable({ rows }: { rows: MLRow[] }) {
     <div className="overflow-auto rounded-lg border border-line">
       <table className="w-full text-sm">
         <thead><tr>{["#", "Ticker", "Sector", "Price", "ML Percentile (12mo)", "P(beat)", "RSI14"].map((h) =>
-          <th key={h} className="bg-head px-3 py-2 text-left text-xs uppercase text-mute" title={h === "ML Percentile (12mo)" ? RANKING_EXPLAINER : undefined}>{h}</th>)}</tr></thead>
+          <th key={h} className="bg-head px-3 py-2 text-left text-xs uppercase text-mute" title={h === "ML Percentile (12mo)" ? RANKING_EXPLAINER : h === "P(beat)" ? PBEAT_EXPLAINER : undefined}>{h}</th>)}</tr></thead>
         <tbody>
           {rows.map((r, i) => (
             <tr key={r.ticker} className="border-t border-line-faint">
@@ -313,7 +325,7 @@ function DetailBlock({ data }: { data: MLPred }) {
             <div className="mb-3 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
               <Metric label="Price" value={row.price != null ? fmtMoney(row.price) : "—"} />
               <Metric label="ML Percentile (12mo)" value={<PercentileCell rank={row.pred_12m_rank} />} hint="relative ranking, not expected return" />
-              <Metric label="P(beat, 12m)" value={row.c78q_post != null ? `${(row.c78q_post * 100).toFixed(1)}%` : "—"} hint={row.c78q_rank != null ? `rank ${row.c78q_rank}` : undefined} />
+              <Metric label="P(beat, next 21d)" value={row.c78q_post != null ? `${(row.c78q_post * 100).toFixed(1)}%` : "—"} hint={`${row.c78q_rank != null ? `rank ${row.c78q_rank} · ` : ""}as of ${data.c78q_as_of ?? "—"}`} />
               <Metric label="Streams active" value={row.n_active} />
               <Metric label="RSI14" value={row.rsi14 != null ? row.rsi14.toFixed(0) : "—"} />
               <Metric label="RSI2" value={row.rsi2 != null ? row.rsi2.toFixed(0) : "—"} />
