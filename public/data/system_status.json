@@ -1,60 +1,63 @@
 {
   "bake": {
     "fresh": true,
-    "at": "2026-12-17T20:02:59"
+    "at": "2026-12-18T01:00:02"
   },
   "engines": {
-    "binary": {
-      "current": false,
-      "asOf": null
-    },
     "return": {
       "current": false,
-      "asOf": null
+      "asOf": "2026-11-30"
     }
   },
   "ppi": {
-    "score": 46.9,
+    "score": 46.5,
     "level": "ELEVATED"
   },
-  "c78q": {
-    "pnl": null,
-    "nextRebalance": null,
-    "rebalanceModel": null,
-    "rebalanceBookType": null,
-    "effectiveTradingDay": null
+  "watchdog": {
+    "ok": false,
+    "alerts": [
+      {
+        "kind": "lapsed_layer",
+        "layer": "web",
+        "source": "meta.json",
+        "age_sessions": 2.0,
+        "budget_sessions": 1.5,
+        "age_days": 2.7
+      },
+      {
+        "kind": "schedule_gate_past_due",
+        "layer": "stage5",
+        "source": "paper_track_event_pead.json",
+        "sleeve": "paper_track_event_pead",
+        "next_rebalance_date": "2026-11-01",
+        "today": "2026-11-03",
+        "note": "a schedule value that GATES an execution path is past due (_paper_track_update.py reads this)"
+      },
+      {
+        "kind": "schedule_gate_past_due",
+        "layer": "web",
+        "source": "paper_track_event_pead.json",
+        "sleeve": "paper_track_event_pead",
+        "next_rebalance_date": "2026-11-01",
+        "today": "2026-11-03",
+        "note": "a schedule value that GATES an execution path is past due (_paper_track_update.py reads this)"
+      },
+      {
+        "kind": "delivery_stall",
+        "source": "web repo public/data",
+        "last_commit": "2026-10-31T08:31:48-04:00",
+        "age_hours": 65.0,
+        "budget_hours": 48
+      }
+    ],
+    "checked_at": "2026-11-03T00:30:06.163504"
   },
-  "strategies": {
-    "axia": {
-      "book_type": "paper",
-      "retired": true,
-      "status": "retired (holdings-redundant)",
-      "next_rebalance": null,
-      "rebalance_model": null
-    },
-    "horme": {
-      "book_type": "paper",
-      "retired": true,
-      "status": "retired (holdings-redundant)",
-      "next_rebalance": null,
-      "rebalance_model": null
-    },
-    "krasis": {
-      "book_type": "paper",
-      "retired": true,
-      "status": "retired (holdings-redundant)",
-      "next_rebalance": null,
-      "rebalance_model": null
-    }
-  },
-  "watchdog": null,
   "market": {
-    "state": "rth"
+    "state": "closed"
   },
   "_meta": {
-    "ppi_as_of": "2026-12-17",
+    "ppi_as_of": "2026-12-18",
     "ppi_breadth_pct": 27.8,
-    "source": "PPI computed live (SPY/VIX/VVIX + baked-universe breadth, decoupled from c78q); c78q nextRebalance from monthly ETL; mlpred effective_date; US session snapshot",
-    "pnl_note": "null \u2014 no live mark newer than entry; not fabricated"
+    "source": "PPI computed live (SPY/VIX/VVIX + baked-universe breadth); mlpred effective_date; US session snapshot"
   }
 }

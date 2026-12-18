@@ -1,77 +1,77 @@
 {
  "product": "Stock of the Day",
- "date": "2026-10-23",
+ "date": "2026-12-11",
  "pick": {
-  "ticker": "WDC",
-  "consensus": 87.0,
+  "ticker": "ECPG",
+  "consensus": 85.9,
   "n_streams": 5,
   "streams": {
-   "S1": 99.2,
-   "S2": 99.0,
-   "S3": 96.9,
-   "S4": 89.3,
-   "S5": 50.7
+   "S1": 96.6,
+   "S2": 94.6,
+   "S3": 95.2,
+   "S4": 59.3,
+   "S5": 83.6
   }
  },
  "runners_up": [
   {
-   "ticker": "DINO",
-   "consensus": 85.9,
+   "ticker": "WDC",
+   "consensus": 85.8,
    "n_streams": 5,
    "streams": {
-    "S1": 93.5,
-    "S2": 96.7,
-    "S3": 99.7,
-    "S4": 75.0,
-    "S5": 64.7
+    "S1": 99.2,
+    "S2": 96.5,
+    "S3": 94.4,
+    "S4": 80.9,
+    "S5": 58.2
+   }
+  },
+  {
+   "ticker": "INSW",
+   "consensus": 81.5,
+   "n_streams": 5,
+   "streams": {
+    "S1": 99.0,
+    "S2": 92.6,
+    "S3": 86.3,
+    "S4": 68.8,
+    "S5": 60.7
    }
   },
   {
    "ticker": "MBIN",
-   "consensus": 82.9,
+   "consensus": 81.1,
    "n_streams": 4,
    "streams": {
     "S1": 88.9,
-    "S2": 88.8,
-    "S3": 98.9,
+    "S2": 82.3,
+    "S3": 98.7,
     "S4": null,
-    "S5": 55.0
+    "S5": 54.3
    }
   },
   {
-   "ticker": "STLD",
-   "consensus": 82.9,
+   "ticker": "ENVA",
+   "consensus": 79.5,
    "n_streams": 5,
    "streams": {
-    "S1": 93.8,
-    "S2": 89.9,
-    "S3": 85.6,
-    "S4": 75.3,
-    "S5": 69.8
+    "S1": 98.1,
+    "S2": 90.6,
+    "S3": 90.4,
+    "S4": 54.6,
+    "S5": 63.9
    }
   },
   {
    "ticker": "MATX",
-   "consensus": 82.6,
+   "consensus": 79.2,
    "n_streams": 5,
    "streams": {
     "S1": 95.3,
-    "S2": 91.6,
-    "S3": 93.1,
-    "S4": 63.6,
-    "S5": 69.2
-   }
-  },
-  {
-   "ticker": "TGTX",
-   "consensus": 82.1,
-   "n_streams": 5,
-   "streams": {
-    "S1": 95.1,
-    "S2": 94.7,
-    "S3": 80.8,
-    "S4": 75.8,
-    "S5": 64.2
+    "S2": 92.5,
+    "S3": 99.4,
+    "S4": 47.8,
+    "S5": 61.1
    }
   }
  ],

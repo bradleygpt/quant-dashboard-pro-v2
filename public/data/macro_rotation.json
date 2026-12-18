@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-11-03",
+  "generated_at": "2026-12-18",
   "model": "qwen2.5:7b",
-  "rotation": "Given the high severity of persistent inflationary pressures and monetary policy tightening, sectors like energy and materials may benefit. Conversely, technology and consumer discretionary sectors could face pressure due to higher interest rates and potential economic slowdown.",
+  "rotation": "Given the high severity of inflationary pressures and the Fed's projected higher interest rates, sectors like utilities and consumer staples could be favored for their defensive qualities. Conversely, technology and real estate sectors might face pressure due to higher borrowing costs. Additionally, with geopolitical risks and supply chain disruptions, defensive sectors such as healthcare and consumer discretionary (focused on essential goods) could outperform.",
   "risks_used": [
     {
-      "title": "Persistent Inflationary Pressures Amidst Geopolitical Shocks",
+      "title": "Persistent Inflationary Pressures and Policy Dilemmas",
       "category": "Inflation",
       "severity": "High"
     },
     {
-      "title": "AI Investment Boom and its Economic Impact",
+      "title": "Geopolitical Fragmentation and Supply Chain Disruptions",
+      "category": "Geopolitical",
+      "severity": "High"
+    },
+    {
+      "title": "Slowing Global Growth Amidst Divergent Economic Paths",
       "category": "Growth",
       "severity": "High"
     },
     {
-      "title": "Monetary Policy Tightening and its Lagged Effects",
-      "category": "Policy",
+      "title": "Elevated US Fiscal Deficits and Rising Debt Levels",
+      "category": "Fiscal",
       "severity": "High"
     },
     {
-      "title": "Geopolitical Fragmentation and Trade Tensions",
-      "category": "Geopolitical",
+      "title": "AI Investment Boom and Productivity Uncertainty",
+      "category": "Markets",
       "severity": "Medium"
     },
     {
-      "title": "Elevated Public Debt and Fiscal Vulnerabilities",
-      "category": "Fiscal",
-      "severity": "Medium"
-    },
-    {
-      "title": "Labor Market Resilience Amidst Shifting Dynamics",
+      "title": "Labor Market Weakness and Shifting Dynamics",
       "category": "Labor",
       "severity": "Medium"
     },
     {
-      "title": "Commodity Price Volatility and Supply Constraints",
+      "title": "US Equity and Bond Market Volatility and Valuations",
       "category": "Markets",
       "severity": "Medium"
     },
     {
-      "title": "Financial Market Stability and Interest Rate Risk",
-      "category": "Markets",
+      "title": "Trade Policy Uncertainty and Tariffs",
+      "category": "Trade",
       "severity": "Low"
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T19:57:56Z",
-  "source_commit": "b004fe1",
+  "generated_at": "2026-12-18T05:56:12Z",
+  "source_commit": "f154551",
   "default_preset": "equal",
   "default_floor": 0,
   "floors": [
@@ -64,7 +64,7 @@
       "backtest_window": "TOP-25 equal-weight \u00b7 quarterly rebalance \u00b7 2011+ (EDGAR point-in-time era)"
     },
     "research_vq": {
-      "label": "\u2697 Project Axia \u00b7 Research Prior \u00b7 Value+Quality (2011-26 OOS)",
+      "label": "\u2697 Research VQ \u00b7 Value+Quality (2011-26 OOS)",
       "weights": {
         "Valuation": 0.5,
         "Growth": 0.2,
