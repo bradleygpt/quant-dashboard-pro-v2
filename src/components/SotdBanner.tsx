@@ -9,7 +9,8 @@ import { useStore } from "../store";
 // stock_of_the_day.json — the fidelity-gated nightly artifact.
 
 const STREAM_META: Record<string, { label: string; desc: string }> = {
-  S1: { label: "c78q posterior", desc: "the binary classifier's probability of beating the market over 12 months" },
+  // P(beat): label quantile 0.78, horizon 21 trading days — never a 12-month probability (fixed 2026-12-18).
+  S1: { label: "c78q posterior", desc: "P(beat): the binary classifier's probability that the next 21 trading days' return lands in the top 22% of the universe" },
   S2: { label: "ML 12-month ranking", desc: "the return-engine ensemble's relative-attractiveness percentile (rank-served)" },
   S3: { label: "FV upside", desc: "fair value vs price" },
   S4: { label: "event grade", desc: "PEAD drift + 8-K sentiment + insider activity" },
