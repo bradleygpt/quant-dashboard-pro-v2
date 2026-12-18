@@ -1,63 +1,25 @@
 {
   "bake": {
     "fresh": true,
-    "at": "2026-12-18T01:00:02"
+    "at": "2026-12-18T10:51:20"
   },
   "engines": {
     "return": {
       "current": false,
-      "asOf": "2026-11-30"
+      "asOf": null
     }
   },
   "ppi": {
     "score": 46.5,
     "level": "ELEVATED"
   },
-  "watchdog": {
-    "ok": false,
-    "alerts": [
-      {
-        "kind": "lapsed_layer",
-        "layer": "web",
-        "source": "meta.json",
-        "age_sessions": 2.0,
-        "budget_sessions": 1.5,
-        "age_days": 2.7
-      },
-      {
-        "kind": "schedule_gate_past_due",
-        "layer": "stage5",
-        "source": "paper_track_event_pead.json",
-        "sleeve": "paper_track_event_pead",
-        "next_rebalance_date": "2026-11-01",
-        "today": "2026-11-03",
-        "note": "a schedule value that GATES an execution path is past due (_paper_track_update.py reads this)"
-      },
-      {
-        "kind": "schedule_gate_past_due",
-        "layer": "web",
-        "source": "paper_track_event_pead.json",
-        "sleeve": "paper_track_event_pead",
-        "next_rebalance_date": "2026-11-01",
-        "today": "2026-11-03",
-        "note": "a schedule value that GATES an execution path is past due (_paper_track_update.py reads this)"
-      },
-      {
-        "kind": "delivery_stall",
-        "source": "web repo public/data",
-        "last_commit": "2026-10-31T08:31:48-04:00",
-        "age_hours": 65.0,
-        "budget_hours": 48
-      }
-    ],
-    "checked_at": "2026-11-03T00:30:06.163504"
-  },
+  "watchdog": null,
   "market": {
-    "state": "closed"
+    "state": "pre"
   },
   "_meta": {
     "ppi_as_of": "2026-12-18",
-    "ppi_breadth_pct": 27.8,
+    "ppi_breadth_pct": 29.7,
     "source": "PPI computed live (SPY/VIX/VVIX + baked-universe breadth); mlpred effective_date; US session snapshot"
   }
 }
