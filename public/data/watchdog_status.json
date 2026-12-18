@@ -1,34 +1,13 @@
 {
   "ok": false,
-  "checked_at": "2026-12-18T00:30:19.237848",
+  "checked_at": "2026-12-18T13:00:25.326218",
   "alerts": [
     {
-      "kind": "lapsed_pin",
-      "layer": "v3_deploy",
-      "source": "akribeia-dashboard-v3 pinned data version",
-      "age_sessions": 32.0,
-      "budget_sessions": 3,
-      "age_days": 45.0
-    },
-    {
-      "kind": "lapsed_heartbeat",
-      "source": "ops/heartbeats/data_publish.json",
-      "age_sessions": 32.0,
-      "budget_sessions": 2,
-      "age_days": 45.0
-    },
-    {
-      "kind": "delivery_stall",
-      "source": "akribeia-data last push",
-      "age_sessions": 32.0,
-      "budget_sessions": 2,
-      "age_days": 45.0,
-      "note": "bulk data repo has not received a push despite changed files"
+      "kind": "job_failed_flag",
+      "source": "ops/heartbeats/v3_refresh_trigger_FAILED.json"
     }
   ],
   "notify": {
-    "toast": "skipped: BurntToast not installed",
-    "email": "sent to bmhartnett1990@gmail.com",
-    "notified_at": "2026-12-18T00:30:23"
+    "suppressed": "--no-notify"
   }
 }

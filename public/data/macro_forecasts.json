@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:51:00",
+  "generated_at": "2026-12-18T14:03:01",
   "consensus": {
     "metrics": [
       "gdp",
@@ -33,7 +33,7 @@
         "name": "Federal Reserve (SEP)",
         "kind": "official",
         "live": true,
-        "as_of": "2026-12",
+        "as_of": "2026-12-09",
         "source": "FRED Release 326 (FOMC SEP)",
         "url": "https://fred.stlouisfed.org/release?rid=326",
         "notes": "Inflation = PCE (the Fed's gauge), not CPI. Median dot per year.",
@@ -271,7 +271,7 @@
   },
   "dot_plot": {
     "live": true,
-    "as_of": "2026-12",
+    "as_of": "2026-12-09",
     "source": "FRED Release 326 (FOMC SEP)",
     "url": "https://fred.stlouisfed.org/release?rid=326",
     "years": [
@@ -321,7 +321,7 @@
     {
       "id": "fed_sep",
       "name": "Federal Reserve (SEP)",
-      "as_of": "2026-12",
+      "as_of": "2026-12-09",
       "live": true,
       "source": "FRED Release 326 (FOMC SEP)",
       "url": "https://fred.stlouisfed.org/release?rid=326",
