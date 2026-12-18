@@ -50,6 +50,12 @@ jobs:
         run: pip install -r source/requirements.txt pyarrow
 
       - name: Re-bake against fresh caches
+        env:
+          # The data this repo already serves. This bake has no quant-historical, so no
+          # predictions CSV and no watchdog_status.json; system_status.json carries the
+          # served predictions' as-of and the watchdog block forward from here instead of
+          # writing nulls over the nightly's values (2026-12-18; source bake/system_status_engines.py).
+          BAKE_PUBLISHED_DATA: ${{ github.workspace }}/public/data
         run: |
           # Canonical bake = source/bake/bake.py (cloned from the source repo); it
           # os.chdir(ROOT)+sys.path.insert(ROOT) to resolve its deps from source/.
