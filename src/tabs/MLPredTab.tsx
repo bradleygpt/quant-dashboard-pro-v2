@@ -111,6 +111,13 @@ export default function MLPredTab() {
           };
         }
       }
+      // UNDATED P(BEAT) IS NOT SHOWN (2026-12-18). A payload without c78q_as_of carries P(beat)
+      // of unknown age: the 2026-12-18 publish had seven 2026-08-28 values beside 2026-11-30
+      // rankings. Those rows show a dash like every row without a value. Same rule as the bake
+      // (quant-dashboard-pro bake/mlpred_pbeat.py) and V3's Prolepsis page.
+      if (!j.c78q_as_of) {
+        j = { ...j, rows: j.rows.map((r) => ({ ...r, c78q_post: null, c78q_rank: null })) };
+      }
       setRaw(j);
     });
   }, []);
