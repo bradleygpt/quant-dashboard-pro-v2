@@ -1,7 +1,7 @@
 {
   "bake": {
     "fresh": true,
-    "at": "2026-12-20T19:39:15"
+    "at": "2026-12-21T12:16:07"
   },
   "engines": {
     "return": {
@@ -24,10 +24,10 @@
     "checked_at": "2026-12-18T13:00:25.326218"
   },
   "market": {
-    "state": "closed"
+    "state": "pre"
   },
   "_meta": {
-    "ppi_as_of": "2026-12-20",
+    "ppi_as_of": "2026-12-21",
     "ppi_breadth_pct": 34.6,
     "return_as_of_source": "published system_status.json (this bake has no predictions CSV)",
     "watchdog_source": "published",

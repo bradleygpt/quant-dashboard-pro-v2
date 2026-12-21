@@ -2,7 +2,7 @@
   "sources": {
     "macro_forecasts": {
       "source": "macro_forecasts.build_macro_forecasts \u2014 FRED SEP (Release 326) + World Bank GEP + IMF WEO live; bank house views curated",
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "forecasters": [
         "Federal Reserve (SEP)",
         "IMF (WEO)",
@@ -21,85 +21,85 @@
     },
     "earnings_reviews": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "system_status": {
       "source": "bake.py system_status block (live PPI, mlpred effective_date, US session snapshot)",
-      "as_of": "2026-12-20",
-      "ppi": "43.5 ELEVATED (live PPI, as-of 2026-12-20)",
+      "as_of": "2026-12-21",
+      "ppi": "43.5 ELEVATED (live PPI, as-of 2026-12-21)",
       "consumed_by": "TRI-STAR landing (LandingDemoTab)",
       "check_status": "ok"
     },
     "universe_floor0": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "universe_floor1": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "universe_floor10": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "quarterly": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "snapshots": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "quant_backtest": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "doppelganger": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "etf": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "market_static": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "pundits": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     },
     "help": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-20",
-      "generated_at": "2026-12-20T19:39:15",
+      "as_of": "2026-12-21",
+      "generated_at": "2026-12-21T12:16:08",
       "check_status": "ok"
     }
   },
-  "generated_at": "2026-12-20T19:39:15",
+  "generated_at": "2026-12-21T12:16:08",
   "blob": {
     "version": "20261218T190334Z",
     "published_at": "2026-12-18T19:03:34+00:00",
