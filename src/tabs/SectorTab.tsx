@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useStore, type ViewRow } from "../store";
 import { Card, RatingBadge, GradePill, Spinner } from "../components/ui";
 import { SortableTable, RATING_RANK, type Column } from "../components/SortableTable";
-import { fmtMoney } from "../lib/format";
+import { fmtMoney, fmtScore } from "../lib/format";
 import { loadDataJSON } from "../lib/data";
 import { ComposedChart, Bar, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid, Legend, Cell } from "recharts";
 import { ASSET, INK, SEM, SURFACE } from "../theme";
@@ -52,19 +52,19 @@ export default function SectorTab() {
     for (const r of rows) { if (r.sector === "ETF" || !r.sector) continue; (map.get(r.sector) ?? map.set(r.sector, []).get(r.sector)!).push(r); }
     const list: Omit<SectorRow, "rank">[] = [];
     for (const [sector, rs] of map) {
-      const scores = rs.map((r) => r.composite);
+      const scores = rs.map((r) => r.composite).filter((v): v is number => v != null);
       const totalMcap = rs.reduce((a, r) => a + (r.marketCapB ?? 0), 0);
       const estEarnings = rs.reduce((a, r) => { const pe = r.raw?.trailingPE; const mc = r.marketCapB ?? 0; return a + (pe && pe > 0 && mc > 0 ? mc / pe : 0); }, 0);
       const ratingCounts: Record<string, number> = {};
       for (const c of RATING_COLS) ratingCounts[c] = 0;
-      for (const r of rs) ratingCounts[r.rating] = (ratingCounts[r.rating] ?? 0) + 1;
+      for (const r of rs) if (r.rating) ratingCounts[r.rating] = (ratingCounts[r.rating] ?? 0) + 1;
       const aRated = (ratingCounts["Strong Buy+"] ?? 0) + (ratingCounts["Strong Buy"] ?? 0) + (ratingCounts["Buy"] ?? 0);
       const pillarGrades: Record<string, string> = {};
       for (const p of meta.pillars ?? []) {
         const vals = rs.map((r) => r.pillars[p]).filter((v): v is number => v != null);
         pillarGrades[p] = vals.length ? gradeFromScore(vals.reduce((a, b) => a + b, 0) / vals.length) : "—";
       }
-      const sorted = [...rs].sort((a, b) => b.composite - a.composite);
+      const sorted = rs.filter((r) => r.composite != null).sort((a, b) => b.composite! - a.composite!);
       list.push({
         sector, count: rs.length, totalMcap, estEarnings, aggPe: estEarnings > 0 ? totalMcap / estEarnings : null,
         avgScore: scores.reduce((a, b) => a + b, 0) / rs.length, medianScore: median(scores), stdScore: std(scores),
@@ -82,8 +82,8 @@ export default function SectorTab() {
   const stockCols = useMemo<Column<ViewRow>[]>(() => [
     { key: "ticker", header: "Ticker", sortValue: (r) => r.ticker, render: (r) => <button onClick={() => goToDetail(r.ticker)} className="font-semibold text-link hover:underline">{r.ticker}</button> },
     { key: "name", header: "Name", sortValue: (r) => r.name ?? "", render: (r) => <span className="block max-w-[240px] truncate text-ink-2">{r.name}</span> },
-    { key: "composite", header: "Score", align: "right", sortValue: (r) => r.composite, render: (r) => <span className="font-semibold">{r.composite.toFixed(2)}</span> },
-    { key: "rating", header: "Rating", sortValue: (r) => RATING_RANK[r.rating] ?? 0, render: (r) => <RatingBadge rating={r.rating} /> },
+    { key: "composite", header: "Score", align: "right", sortValue: (r) => r.composite ?? -Infinity, render: (r) => <span className="font-semibold">{fmtScore(r.composite)}</span> },
+    { key: "rating", header: "Rating", sortValue: (r) => RATING_RANK[r.rating ?? ""] ?? 0, render: (r) => <RatingBadge rating={r.rating} /> },
     { key: "price", header: "Price", align: "right", sortValue: (r) => r.price, render: (r) => fmtMoney(r.price) },
     { key: "fv", header: "FV", align: "right", sortValue: (r) => r.fv, render: (r) => fmtMoney(r.fv) },
     { key: "qbp", header: "QBP", align: "right", sortValue: (r) => r.qbp, render: (r) => fmtMoney(r.qbp) },

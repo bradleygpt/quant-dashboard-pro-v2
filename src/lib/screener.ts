@@ -31,7 +31,7 @@ export function applyScreen(rows: ViewRow[], f: ScreenFilters, cfg: ScreenerConf
     for (const m of arr) if (m.type === "pct_range") pctKeys.add(m.key);
 
   let r = rows;
-  if (f.ratings.length) { const s = new Set(f.ratings); r = r.filter((x) => s.has(x.rating)); }
+  if (f.ratings.length) { const s = new Set(f.ratings); r = r.filter((x) => x.rating != null && s.has(x.rating)); }
   if (f.sectors.length) { const s = new Set(f.sectors); r = r.filter((x) => x.sector != null && s.has(x.sector)); }
   if (f.underQbp) r = r.filter((x) => x.qbp != null && x.price != null && x.price <= x.qbp);
 

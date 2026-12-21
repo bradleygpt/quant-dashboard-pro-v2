@@ -14,8 +14,8 @@ export interface Sotd {
 
 export type PresetSel = PresetName | "Custom";
 export interface ViewRow extends Row {
-  composite: number;
-  rating: string;
+  composite: number | null; // null: a fund, or a stock not rated (missing a weighted pillar)
+  rating: string | null; // null for a fund: never a stock rating
 }
 
 interface Store {
@@ -111,9 +111,10 @@ export function StoreProvider({ meta, children }: { meta: Meta; children: React.
       const s = scored.get(r.ticker)!;
       // A missing company name (e.g. MCW once baked as null) must not reach consumers
       // that call name.toLowerCase()/sort — coerce to the ticker so nothing crashes.
-      return { ...r, name: r.name ?? r.ticker, composite: s?.composite ?? 0, rating: s?.rating ?? "Hold" };
+      return { ...r, name: r.name ?? r.ticker, composite: s?.composite ?? null, rating: s?.rating ?? null };
     });
-    vr.sort((a, b) => b.composite - a.composite);
+    // best first; not rated stocks and funds (no composite) after every rated stock
+    vr.sort((a, b) => (b.composite ?? -Infinity) - (a.composite ?? -Infinity));
     const map = new Map<string, ViewRow>();
     for (const r of vr) map.set(r.ticker, r);
     return { rows: vr, byTicker: map };

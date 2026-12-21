@@ -4,7 +4,7 @@ import { RatingBadge, GradePill, Spinner, Pill } from "../components/ui";
 import { SortableTable, RATING_RANK, type Column } from "../components/SortableTable";
 import ThematicExplorer from "../components/ThematicExplorer";
 import NlScreener from "../components/NlScreener";
-import { fmtMoney, fmtCapB, fmtPct } from "../lib/format";
+import { fmtMoney, fmtCapB, fmtPct, fmtScore } from "../lib/format";
 import IndexBadges from "../components/IndexBadges";
 import { applyScreen, flattenMetrics, type ScreenFilters } from "../lib/screener";
 import { useFcfMap, fcfFlag } from "../lib/fcf";
@@ -74,8 +74,8 @@ export default function ScreenerTab() {
       { key: "name", header: "Company", sortValue: (r) => r.name ?? "",
         render: (r) => <span className="block max-w-[200px] truncate text-ink-2" title={r.name ?? ""}>{r.name}</span> },
       { key: "sector", header: "Sector", sortValue: (r) => r.sector ?? "", render: (r) => <span className="text-ink-3">{r.sector}</span> },
-      { key: "composite", header: "Score", align: "right", sortValue: (r) => r.composite, render: (r) => <span className="font-semibold">{r.composite.toFixed(2)}</span> },
-      { key: "rating", header: "Rating", sortValue: (r) => RATING_RANK[r.rating] ?? 0, render: (r) => <RatingBadge rating={r.rating} /> },
+      { key: "composite", header: "Score", align: "right", sortValue: (r) => r.composite ?? -Infinity, render: (r) => <span className="font-semibold">{fmtScore(r.composite)}</span> },
+      { key: "rating", header: "Rating", sortValue: (r) => RATING_RANK[r.rating ?? ""] ?? 0, render: (r) => <RatingBadge rating={r.rating} /> },
       { key: "price", header: "Price", align: "right", sortValue: (r) => r.price, render: (r) => fmtMoney(r.price) },
       { key: "fv", header: "Fair Value", align: "right", sortValue: (r) => r.fv, render: (r) => fmtMoney(r.fv) },
       { key: "fvVerdict", header: "FV Verdict", sortValue: (r) => (r.fvVerdict ? FV_RANK[r.fvVerdict] ?? 0 : null), title: (r) => r.fvVerdict ?? undefined,

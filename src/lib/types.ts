@@ -92,6 +92,10 @@ export interface Row {
   raw: Record<string, number | null>;
   ma_score?: number | null;
   byPreset: Record<PresetName, PresetCell>;
+  // Stocks only (bakes from 2026-12-21): inputs missing per pillar, and the pillars with too
+  // few inputs to grade. A stock missing a weighted pillar has a null composite, "Not rated".
+  missing?: Record<string, string[]>;
+  ungraded?: string[];
 }
 
 export interface UniverseFile {

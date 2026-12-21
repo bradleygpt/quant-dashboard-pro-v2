@@ -12,6 +12,8 @@ import { fetchData, loadDataJSON, loadTickerDetail, loadTickerPrices, loadTicker
 import type { TickerDetail, PriceSeries } from "../lib/types";
 import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, ReferenceLine, CartesianGrid, RadarChart, PolarGrid, PolarAngleAxis, Radar, BarChart, Bar, Cell, ComposedChart } from "recharts";
 import { computeRisk } from "../lib/risk";
+import { NOT_RATED } from "../lib/scoring";
+import type { ViewRow } from "../store";
 import { useLiveData } from "../lib/live";
 import { ASSET, BRASS, ENTITY, INK, LINE, SEM, SURFACE, alpha } from "../theme";
 
@@ -299,12 +301,14 @@ export default function StockDetailTab() {
 
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
         <Metric label="Price" value={fmtMoney(row.price)} hint="baked (daily refresh)" />
-        <Metric label="Composite" value={`${row.composite.toFixed(2)} / 12`} />
+        <Metric label="Composite" value={row.composite != null ? `${row.composite.toFixed(2)} / 12` : row.sector === "ETF" ? "Fund" : NOT_RATED} />
         <Metric label="Fair Value" value={fmtMoney(row.fv)} />
         <Metric label="Quant Buy Point" value={fmtMoney(row.qbp)} />
         <Metric label="Mkt Cap" value={fmtCapB(row.marketCapB)} />
         <Metric label="Prem / Disc" value={row.fv ? fmtPct((row.price! / row.fv - 1) * 100, 1, true) : "—"} hint="price vs FV" />
       </div>
+
+      <MissingData row={row} />
 
       {/* Live Current Quote (intraday, from /api/quote) */}
       {quote.status === "ok" && quote.data?.price != null && (
@@ -315,7 +319,7 @@ export default function StockDetailTab() {
             <Metric label="Range Position" value={quote.data.rangePosition != null ? `${quote.data.rangePosition.toFixed(0)}%` : "—"} />
             <Metric label="Volume" value={quote.data.volume != null ? `${(quote.data.volume / 1e6).toFixed(1)}M` : "—"} />
             <Metric label="VWAP" value={fmtMoney(quote.data.vwap)} hint={quote.data.vwap != null && quote.data.price != null ? fmtPct((quote.data.price / quote.data.vwap - 1) * 100, 1, true) : undefined} />
-            <Metric label="Quant Score" value={`${row.composite.toFixed(1)}/12`} hint={row.rating} />
+            <Metric label="Quant Score" value={row.composite == null ? "—" : `${row.composite.toFixed(1)}/12`} hint={row.rating ?? undefined} />
           </div>
         </Card>
       )}
@@ -409,17 +413,17 @@ export default function StockDetailTab() {
         );
       })()}
 
-      {/* Pillar radar */}
-      <Card title="Pillar Profile" sub="Sector-relative pillar scores (0–12)">
+      {/* Pillar radar (stocks only: a fund has no stock pillars) */}
+      {row.sector !== "ETF" && <Card title="Pillar Profile" sub="Sector-relative pillar scores (0–12). A pillar without enough inputs is marked not graded and drawn at 0.">
         <ResponsiveContainer width="100%" height={240}>
-          <RadarChart data={Object.entries(row.pillars).map(([k, v]) => ({ pillar: k.replace(" Revisions", " Rev"), score: v ?? 0 }))}>
+          <RadarChart data={Object.entries(row.pillars).map(([k, v]) => ({ pillar: k.replace(" Revisions", " Rev") + (v == null ? " (not graded)" : ""), score: v ?? 0 }))}>
             <PolarGrid stroke={LINE.line} />
             <PolarAngleAxis dataKey="pillar" tick={{ fill: INK.ink3, fontSize: 11 }} />
             <Radar dataKey="score" stroke={SEM.link} fill={SEM.link} fillOpacity={0.3} />
             <Tooltip {...tooltipProps} formatter={(v: number) => [v.toFixed(2), "Score"]} />
           </RadarChart>
         </ResponsiveContainer>
-      </Card>
+      </Card>}
 
       {/* Quarterly earnings & revenue growth (YoY) */}
       {quarterlyErr && <Unavailable what="Quarterly fundamentals" detail="quarterly.json failed to load — the earnings/revenue growth chart is hidden rather than silently absent." />}
@@ -592,5 +596,41 @@ export default function StockDetailTab() {
         </div>
       )}
     </div>
+  );
+}
+
+/** What the model is missing for this row, shown in place of a rating it has not earned. */
+function MissingData({ row }: { row: ViewRow }) {
+  if (row.sector === "ETF") {
+    return (
+      <Card title="Fund" sub="The stock model does not grade funds">
+        <p className="text-sm text-ink-3">
+          {row.ticker} is a fund, so it gets no stock pillar grades, quant score, rating, fair value or buy point.
+          Fund-level views are on the ETF tab.
+        </p>
+      </Card>
+    );
+  }
+  const missing = Object.entries(row.missing ?? {});
+  const ungraded = row.ungraded ?? [];
+  if (!missing.length && !ungraded.length) return null;
+  return (
+    <Card title={row.composite == null ? "Not rated: missing data" : "Missing inputs"}
+      sub={row.composite == null
+        ? "A pillar with fewer than half of its inputs is not graded, and a stock missing a pillar the model weighs gets no score or rating."
+        : "Graded on the inputs it has; a missing input is left out, never scored as best or worst."}>
+      <ul className="space-y-1 text-sm">
+        {missing.map(([pillar, names]) => (
+          <li key={pillar}>
+            <span className={ungraded.includes(pillar) ? "font-semibold text-ink" : "text-ink-2"}>{pillar}</span>
+            {ungraded.includes(pillar) && <span className="ml-2 text-xs text-mute">not graded</span>}
+            <span className="text-ink-3">: missing {names.join(", ")}</span>
+          </li>
+        ))}
+        {ungraded.filter((p) => !(row.missing ?? {})[p]).map((p) => (
+          <li key={p}><span className="font-semibold text-ink">{p}</span><span className="ml-2 text-xs text-mute">not graded</span></li>
+        ))}
+      </ul>
+    </Card>
   );
 }

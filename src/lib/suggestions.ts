@@ -2,6 +2,7 @@
 // actionable portfolio recommendations. Built from the (parity-gated) analyze
 // output + the scored universe. Deterministic.
 import type { ViewRow } from "../store";
+import { fmtScore } from "./format";
 import type { PortfolioAnalysis } from "./portfolio";
 import { INK, SEM } from "../theme";
 
@@ -84,7 +85,7 @@ export function generateSuggestions(analysis: PortfolioAnalysis, rows: ViewRow[]
     const isNew = !portSectors.has(r.sector);
     const sh = r.price ? tgtDollar / r.price : 0;
     s.push({ type: "opportunity", priority: isNew ? 3 : 4, category: "new_position", title: `ADD ${r.ticker}: Strong Buy${isNew ? ` (adds ${r.sector})` : ""}`,
-      action: `Buy ~${sh.toFixed(0)} shares at ${money(r.price ?? 0)} = ${money(tgtDollar)} (5%)`, reasoning: `${r.name ?? r.ticker} scores ${r.composite.toFixed(1)}/12. ${isNew ? "Diversifies portfolio." : "Quality addition."}` });
+      action: `Buy ~${sh.toFixed(0)} shares at ${money(r.price ?? 0)} = ${money(tgtDollar)} (5%)`, reasoning: `${r.name ?? r.ticker} scores ${fmtScore(r.composite, 1)}/12. ${isNew ? "Diversifies portfolio." : "Quality addition."}` });
   }
   // 7. weak holdings
   for (const p of stocks) {

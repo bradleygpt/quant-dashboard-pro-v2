@@ -34,7 +34,9 @@ export function Metric({ label, value, hint }: { label: string; value: React.Rea
   );
 }
 
-export function RatingBadge({ rating }: { rating: string }) {
+/** null = a fund: the stock model never rates one. "Not rated" = a stock missing a pillar. */
+export function RatingBadge({ rating }: { rating: string | null | undefined }) {
+  if (!rating) return <span className="text-mute" title="Fund: the stock model does not rate funds">—</span>;
   const c = RATING_COLORS[rating] ?? INK.mute;
   return (
     <span

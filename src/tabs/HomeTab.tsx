@@ -5,7 +5,7 @@ import { SortableTable, RATING_RANK, type Column } from "../components/SortableT
 import IndexBadges from "../components/IndexBadges";
 import AnomalyCallouts from "../components/AnomalyCallouts";
 import UniverseSummary from "../components/UniverseSummary";
-import { fmtMoney, fmtPct } from "../lib/format";
+import { fmtMoney, fmtPct, fmtScore } from "../lib/format";
 import { blobPublishAgeDays, loadDataJSON } from "../lib/data";
 import PpiHistory from "../components/PpiHistory";
 import { useLiveData } from "../lib/live";
@@ -55,10 +55,10 @@ export default function HomeTab() {
 
   const ratingCounts = useMemo(() => {
     const c: Record<string, number> = {};
-    for (const r of stocks) c[r.rating] = (c[r.rating] ?? 0) + 1;
+    for (const r of stocks) if (r.rating) c[r.rating] = (c[r.rating] ?? 0) + 1;
     return c;
   }, [stocks]);
-  const breadthCount = useMemo(() => stocks.filter((r) => r.composite >= threshold).length, [stocks, threshold]);
+  const breadthCount = useMemo(() => stocks.filter((r) => r.composite != null && r.composite >= threshold).length, [stocks, threshold]);
 
   // publish dead-man (S6, 2026-07-21): the bulk-publish leg died silently for 5 days
   // and the watchdog badge rode the same broken delivery. This check is consumer-side:
@@ -80,14 +80,14 @@ export default function HomeTab() {
 
   const analysis = useMemo(() => analyzePortfolio(holdings, new Map(rows.map((r) => [r.ticker, r])), rows), [holdings, rows]);
 
-  const topOps = useMemo(() => stocks.filter((r) => r.rating === "Strong Buy+" || r.rating === "Strong Buy").sort((a, b) => b.composite - a.composite).slice(0, 6), [stocks]);
+  const topOps = useMemo(() => stocks.filter((r) => r.rating === "Strong Buy+" || r.rating === "Strong Buy").sort((a, b) => (b.composite ?? -Infinity) - (a.composite ?? -Infinity)).slice(0, 6), [stocks]);
 
   const screenerCols = useMemo<Column<ViewRow>[]>(() => [
     { key: "ticker", header: "Ticker", sortValue: (r) => r.ticker, render: (r) => <><button onClick={() => goToDetail(r.ticker)} className="font-semibold text-link hover:underline">{r.ticker}</button><IndexBadges ticker={r.ticker} /></> },
     { key: "name", header: "Name", sortValue: (r) => r.name ?? "", render: (r) => <span className="block max-w-[200px] truncate text-ink-2">{r.name}</span> },
     { key: "sector", header: "Sector", sortValue: (r) => r.sector ?? "", render: (r) => <span className="text-ink-3">{r.sector}</span> },
-    { key: "composite", header: "Score", align: "right", sortValue: (r) => r.composite, render: (r) => <span className="font-semibold">{r.composite.toFixed(2)}</span> },
-    { key: "rating", header: "Rating", sortValue: (r) => RATING_RANK[r.rating] ?? 0, render: (r) => <RatingBadge rating={r.rating} /> },
+    { key: "composite", header: "Score", align: "right", sortValue: (r) => r.composite ?? -Infinity, render: (r) => <span className="font-semibold">{fmtScore(r.composite)}</span> },
+    { key: "rating", header: "Rating", sortValue: (r) => RATING_RANK[r.rating ?? ""] ?? 0, render: (r) => <RatingBadge rating={r.rating} /> },
     { key: "price", header: "Price", align: "right", sortValue: (r) => r.price, render: (r) => fmtMoney(r.price) },
     { key: "fv", header: "FV", align: "right", sortValue: (r) => r.fv, render: (r) => fmtMoney(r.fv) },
   ], [goToDetail]);
@@ -219,7 +219,7 @@ export default function HomeTab() {
             <button key={r.ticker} onClick={() => goToDetail(r.ticker)} className="rounded-md border border-line bg-panel p-2 text-left hover:border-active">
               <div className="font-semibold text-link">{r.ticker}</div>
               <div className="truncate text-[10px] text-mute">{r.name}</div>
-              <div className="mt-1 text-sm font-semibold">{r.composite.toFixed(1)}</div>
+              <div className="mt-1 text-sm font-semibold">{fmtScore(r.composite, 1)}</div>
               <RatingBadge rating={r.rating} />
             </button>
           ))}

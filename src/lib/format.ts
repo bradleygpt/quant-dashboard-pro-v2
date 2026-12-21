@@ -3,6 +3,11 @@ export function fmtMoney(v: number | null | undefined, dp = 2): string {
   return `$${v.toLocaleString(undefined, { minimumFractionDigits: dp, maximumFractionDigits: dp })}`;
 }
 
+/** A composite score, or "—" when there is none (a fund, or a stock not rated). */
+export function fmtScore(v: number | null | undefined, dp = 2): string {
+  return v == null || !Number.isFinite(v) ? "—" : v.toFixed(dp);
+}
+
 export function fmtNum(v: number | null | undefined, dp = 2): string {
   if (v == null || !Number.isFinite(v)) return "—";
   return v.toLocaleString(undefined, { minimumFractionDigits: dp, maximumFractionDigits: dp });

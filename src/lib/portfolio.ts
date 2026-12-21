@@ -12,7 +12,7 @@
 //  - weighted_rating is computed on the UNROUNDED weighted composite; the
 //    reported weighted_composite is that value rounded to 2dp.
 import type { ViewRow } from "../store";
-import { pyRound, pyRound2, PILLARS } from "./scoring.ts";
+import { pyRound, pyRound2, PILLARS, NOT_RATED } from "./scoring.ts";
 
 export interface Holding { ticker: string; shares: number; cost_basis?: number | null }
 export interface RawRef { sector: string | null; price: number | null; isEtf: boolean }
@@ -21,7 +21,7 @@ export interface Position {
   ticker: string; name: string | null; shares: number; price: number | null;
   market_value: number | null; cost_basis?: number | null; gain_pct: number | null;
   sector: string | null; type: "stock" | "etf"; composite: number | null; rating: string;
-  weight: number | null; pillars: Record<string, number>;
+  weight: number | null; pillars: Record<string, number | null>; // null: pillar not graded
 }
 export interface PortfolioAnalysis {
   total_value: number;
@@ -70,12 +70,14 @@ export function analyzePortfolio(
       const price = r.price;
       const mv = price == null ? null : h.shares * price;
       const cb = h.cost_basis;
-      const pillars: Record<string, number> = {};
-      for (const p of PILLARS) pillars[p] = pyRound2(r.pillars[p] ?? 0);
+      // a missing pillar stays missing (null), never 0, and a fund has none (2026-12-21)
+      const pillars: Record<string, number | null> = {};
+      for (const p of PILLARS) { const v = r.pillars?.[p]; pillars[p] = v == null ? null : pyRound2(v); }
       positions.push({
         ticker: tk, name: r.name, shares: h.shares, price: r.price, market_value: mv,
         cost_basis: cb, gain_pct: cb && cb > 0 && price != null ? (price - cb) / cb * 100 : null,
-        sector: r.sector, type: "stock", composite: r.composite, rating: r.rating, weight: null, pillars,
+        sector: r.sector, type: "stock", composite: r.composite,
+        rating: r.rating ?? (r.sector === "ETF" ? "N/A (ETF)" : NOT_RATED), weight: null, pillars,
       });
       continue;
     }
@@ -113,11 +115,13 @@ export function analyzePortfolio(
   const etfW = positions.filter((p) => p.type === "etf").reduce((a, p) => a + (p.weight ?? 0), 0);
   const stockW = 1 - etfW;
 
-  // pillar weighted avgs (stocks only); raw-branch pillars are 0 -> dilute
+  // pillar weighted avgs (stocks only) over the holdings that have the pillar: a missing
+  // pillar is left out, never averaged in as 0 (2026-12-21)
   const pillarScores: Record<string, number> = {};
   for (const pk of PILLARS) {
-    pillarScores[pk] = stocks.length && stocksW > 0
-      ? stocks.reduce((a, p) => a + (p.weight ?? 0) * (p.pillars[pk] ?? 0), 0) / stocksW : 0;
+    const has = stocks.filter((p) => p.weight != null && p.pillars[pk] != null);
+    const w = has.reduce((a, p) => a + p.weight!, 0);
+    pillarScores[pk] = w > 0 ? has.reduce((a, p) => a + p.weight! * p.pillars[pk]!, 0) / w : 0;
   }
   // universe avgs over ALL rows (incl ETFs), rounded pillar columns
   const uniAvg: Record<string, number> = {};
@@ -190,7 +194,7 @@ function selectWithSectorCap(cands: ViewRow[], maxPos: number, sectorCap: number
   let selected = cands.slice(0, maxPos);
   for (let it = 0; it < maxPos; it++) {
     if (!selected.length) break;
-    const raw = selected.map((r) => Math.pow(r.composite, power));
+    const raw = selected.map((r) => Math.pow(r.composite!, power));
     const totalW = raw.reduce((a, b) => a + b, 0);
     if (totalW <= 0) break;
     const sectorTotals = new Map<string, number>();
@@ -206,7 +210,7 @@ function selectWithSectorCap(cands: ViewRow[], maxPos: number, sectorCap: number
     if (members.length <= 1) break;
     // drop lowest-composite member of the worst sector (pandas idxmin = first min)
     let lowest = members[0];
-    for (const r of members) if (r.composite < lowest.composite) lowest = r;
+    for (const r of members) if (r.composite! < lowest.composite!) lowest = r;
     selected = selected.filter((r) => r.ticker !== lowest.ticker);
   }
   return selected;
@@ -216,11 +220,11 @@ function selectWithSectorCap(cands: ViewRow[], maxPos: number, sectorCap: number
 // top 25 non-ETF stocks by composite, EQUAL weight (no sector cap / score floor).
 export function buildTop25(rows: ViewRow[], capital: number): QpPosition[] {
   const stocks = rows.filter((r) => r.sector !== "ETF" && r.composite != null && r.price != null && r.price > 0)
-    .sort((a, b) => b.composite - a.composite).slice(0, 25);
+    .sort((a, b) => b.composite! - a.composite!).slice(0, 25);
   if (!stocks.length) return [];
   const w = 1 / stocks.length;
   return stocks.map((r) => ({
-    ticker: r.ticker, sector: r.sector, rating: r.rating, composite_score: r.composite, price: r.price!,
+    ticker: r.ticker, sector: r.sector, rating: r.rating ?? NOT_RATED, composite_score: r.composite!, price: r.price!,
     weight_pct: pyRound(w * 100, 2), dollars: pyRound(w * capital, 2),
     shares: pyRound(pyRound(w * capital, 2) / r.price!, 3), market_cap_b: pyRound((r.marketCap ?? 0) / 1e9, 2),
   }));
@@ -234,14 +238,14 @@ export function buildOptimalPortfolio(
   let cands = rows.filter((r) =>
     r.composite != null && r.marketCap != null && r.price != null && r.sector != null &&
     r.composite >= s.score_floor && r.marketCap >= s.min_market_cap_b * 1e9 && r.price > 0);
-  cands = [...cands].sort((a, b) => b.composite - a.composite).slice(0, s.max_positions * 2);
+  cands = [...cands].sort((a, b) => b.composite! - a.composite!).slice(0, s.max_positions * 2);
   if (!cands.length) return [];
   const power = resolvePower(preset, weightScheme);
   const selected = selectWithSectorCap(cands, s.max_positions, s.sector_cap, power);
   if (!selected.length) return [];
 
   // raw_weight = score^power; normalize; clip ceiling; renormalize
-  let wp = selected.map((r) => Math.pow(r.composite, power));
+  let wp = selected.map((r) => Math.pow(r.composite!, power));
   let tot = wp.reduce((a, b) => a + b, 0);
   wp = wp.map((w) => w / tot);
   wp = wp.map((w) => Math.min(w, s.position_ceiling));
@@ -256,7 +260,7 @@ export function buildOptimalPortfolio(
   rec = rec.map((o) => ({ ...o, weight: o.weight / tot2 }));
 
   const out = rec.map((o) => ({
-    ticker: o.r.ticker, sector: o.r.sector, rating: o.r.rating, composite_score: o.r.composite,
+    ticker: o.r.ticker, sector: o.r.sector, rating: o.r.rating ?? NOT_RATED, composite_score: o.r.composite!,
     price: o.r.price!, weight_pct: pyRound(o.weight * 100, 2),
     dollars: pyRound(o.weight * capital, 2),
     shares: pyRound(pyRound(o.weight * capital, 2) / o.r.price!, 3),

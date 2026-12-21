@@ -266,7 +266,7 @@ function UniverseTable({ rows, goToDetail }: { rows: ViewRow[]; goToDetail: (t: 
         aumB: e?.aum != null ? e.aum / 1e9 : u ? u.marketCapB : null,
         composite: u ? u.composite : null,
         lt_score: e?.lt_score ?? null, coverage: e?.coverage ?? 0,
-        inUniverse: !!u, rating: u?.rating,
+        inUniverse: !!u, rating: u?.rating ?? undefined,
         assetClass: e?.asset_class, ratingOk: e?.rating_ok ?? (e?.lt_score != null), note: e?.note,
       };
     });

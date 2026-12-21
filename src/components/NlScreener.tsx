@@ -26,7 +26,7 @@ export default function NlScreener() {
       const gs = meta.grade_scores ?? {};
       const out = rows.filter((row) => row.sector !== "ETF").filter((row) => {
         if (f.minComposite != null && (row.composite ?? 0) < f.minComposite) return false;
-        if (f.ratingMin && (RATING_RANK[row.rating] ?? 0) < (RATING_RANK[f.ratingMin] ?? 0)) return false;
+        if (f.ratingMin && (RATING_RANK[row.rating ?? ""] ?? 0) < (RATING_RANK[f.ratingMin] ?? 0)) return false;
         if (f.sectors?.length && !f.sectors.includes(row.sector ?? "")) return false;
         if (f.fvVerdict && row.fvVerdict !== f.fvVerdict) return false;
         for (const [p, g] of Object.entries(f.gradeMin ?? {})) {
