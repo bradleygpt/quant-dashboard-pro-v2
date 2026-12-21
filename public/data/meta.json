@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T12:11:07Z",
-  "source_commit": "0d927e7",
+  "generated_at": "2026-12-21T22:46:33Z",
+  "source_commit": "1f7ce69",
   "default_preset": "equal",
   "default_floor": 0,
   "floors": [
@@ -163,7 +163,7 @@
       },
       {
         "key": "earningsGrowth",
-        "name": "Earnings Growth (QoQ)",
+        "name": "EPS Growth (YoY)",
         "higher_is_better": true
       },
       {
@@ -173,7 +173,7 @@
       },
       {
         "key": "earningsQuarterlyGrowth",
-        "name": "Earnings Growth (YoY)",
+        "name": "Net Income Growth (YoY)",
         "higher_is_better": true
       }
     ],
@@ -444,7 +444,6 @@
         "Industrials",
         "Real Estate",
         "Technology",
-        "Unknown",
         "Utilities"
       ]
     },
@@ -465,14 +464,13 @@
         "Industrials",
         "Real Estate",
         "Technology",
-        "Unknown",
         "Utilities"
       ]
     },
     "10": {
       "floor": 10,
-      "n_total": 627,
-      "n_stocks": 570,
+      "n_total": 628,
+      "n_stocks": 571,
       "n_etf": 57,
       "sectors": [
         "Basic Materials",
@@ -486,7 +484,6 @@
         "Industrials",
         "Real Estate",
         "Technology",
-        "Unknown",
         "Utilities"
       ]
     }
@@ -554,7 +551,7 @@
         },
         {
           "key": "earningsGrowth",
-          "name": "Earnings Growth (QoQ)",
+          "name": "EPS Growth (YoY)",
           "type": "pct_range",
           "default_min": -50,
           "default_max": 200,
@@ -562,7 +559,7 @@
         },
         {
           "key": "earningsQuarterlyGrowth",
-          "name": "Earnings Growth (YoY)",
+          "name": "Net Income Growth (YoY)",
           "type": "pct_range",
           "default_min": -50,
           "default_max": 200,
