@@ -1,20 +1,22 @@
 {
   "tickers": [
     "MU",
-    "ECPG",
-    "SNDK",
-    "DAL",
-    "NEM",
-    "INDV",
-    "ETSY",
-    "NBIX",
-    "UNIT",
+    "SUPN",
     "LPG",
-    "WDC",
-    "SM",
+    "ECPG",
+    "CXW",
+    "RDN",
     "VST",
-    "MO",
-    "APP"
+    "INSW",
+    "PTGX",
+    "HCI",
+    "SNDK",
+    "EMBC",
+    "NEM",
+    "PDD",
+    "LTC",
+    "QNST",
+    "CELH"
   ],
   "cases": [
     {
@@ -27,39 +29,39 @@
       "matches": [
         {
           "match_key": "ZM_2020",
-          "similarity": 0.779,
+          "similarity": 0.654,
           "era_bucket": "2019-2020 (pre-COVID / COVID)",
           "same_sector": true
         },
         {
           "match_key": "NVDA_2016",
-          "similarity": 0.721,
+          "similarity": 0.628,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": true
         },
         {
-          "match_key": "CSCO_1999",
-          "similarity": 0.693,
+          "match_key": "INTC_2000",
+          "similarity": 0.597,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": true
         },
         {
           "match_key": "AAPL_2008",
-          "similarity": 0.555,
+          "similarity": 0.564,
           "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": true
         },
         {
           "match_key": "CRM_2014",
-          "similarity": 0.469,
+          "similarity": 0.458,
           "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": true
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 64.7,
-        "weighted_3yr_pct": 52.2,
-        "weighted_5yr_pct": 319.8,
+        "weighted_1yr_pct": 67.8,
+        "weighted_3yr_pct": 61.6,
+        "weighted_5yr_pct": 328.6,
         "median_1yr_pct": 35,
         "best_1yr": 230,
         "worst_1yr": -45,
@@ -77,40 +79,40 @@
       "matches": [
         {
           "match_key": "ZM_2020",
-          "similarity": 0.779,
+          "similarity": 0.654,
           "era_bucket": "2019-2020 (pre-COVID / COVID)",
           "same_sector": true
         },
         {
           "match_key": "NVDA_2016",
-          "similarity": 0.721,
+          "similarity": 0.628,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": true
         },
         {
-          "match_key": "CSCO_1999",
-          "similarity": 0.693,
+          "match_key": "INTC_2000",
+          "similarity": 0.597,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": true
         },
         {
-          "match_key": "NFLX_2015",
-          "similarity": 0.595,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "match_key": "META_2022",
+          "similarity": 0.569,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
           "same_sector": false
         },
         {
           "match_key": "AAPL_2008",
-          "similarity": 0.555,
+          "similarity": 0.564,
           "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": true
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 56.0,
-        "weighted_3yr_pct": 53.0,
-        "weighted_5yr_pct": 356.1,
-        "median_1yr_pct": -8,
+        "weighted_1yr_pct": 96.8,
+        "weighted_3yr_pct": 100.8,
+        "weighted_5yr_pct": 347.3,
+        "median_1yr_pct": 145,
         "best_1yr": 230,
         "worst_1yr": -45,
         "contributing_count": 5,
@@ -127,39 +129,39 @@
       "matches": [
         {
           "match_key": "ZM_2020",
-          "similarity": 0.779,
+          "similarity": 0.654,
           "era_bucket": "2019-2020 (pre-COVID / COVID)",
           "same_sector": true
         },
         {
           "match_key": "NVDA_2016",
-          "similarity": 0.721,
+          "similarity": 0.628,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": true
         },
         {
-          "match_key": "CSCO_1999",
-          "similarity": 0.693,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        },
-        {
           "match_key": "INTC_2000",
-          "similarity": 0.65,
+          "similarity": 0.597,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": true
         },
         {
           "match_key": "JNJ_2017",
-          "similarity": 0.614,
+          "similarity": 0.595,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
+        },
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.589,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": true
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 30.7,
-        "weighted_3yr_pct": -12.7,
-        "weighted_5yr_pct": 186.3,
+        "weighted_1yr_pct": 30.8,
+        "weighted_3yr_pct": -11.8,
+        "weighted_5yr_pct": 184.1,
         "median_1yr_pct": -27,
         "best_1yr": 230,
         "worst_1yr": -45,
@@ -177,9 +179,325 @@
       "matches": [
         {
           "match_key": "CSCO_1999",
-          "similarity": 0.693,
+          "similarity": 0.589,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -28.0,
+        "weighted_3yr_pct": -85.0,
+        "weighted_5yr_pct": -75.0,
+        "median_1yr_pct": -28,
+        "best_1yr": -28,
+        "worst_1yr": -28,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "SUPN",
+      "opts": {
+        "sector_filter": "same",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.641,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "REGN_2011",
+          "similarity": 0.594,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 145.1,
+        "weighted_3yr_pct": 418.2,
+        "weighted_5yr_pct": 518.0,
+        "median_1yr_pct": 280,
+        "best_1yr": 280,
+        "worst_1yr": 20,
+        "contributing_count": 2,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "SUPN",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "META_2022",
+          "similarity": 0.642,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.641,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "CRM_2014",
+          "similarity": 0.634,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": false
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.621,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        },
+        {
+          "match_key": "REGN_2011",
+          "similarity": 0.594,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 98.9,
+        "weighted_3yr_pct": 222.6,
+        "weighted_5yr_pct": 296.4,
+        "median_1yr_pct": 35,
+        "best_1yr": 280,
+        "worst_1yr": -27,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "SUPN",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "META_2022",
+          "similarity": 0.642,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.641,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "KO_2016",
+          "similarity": 0.636,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "CRM_2014",
+          "similarity": 0.634,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": false
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.621,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 44.8,
+        "weighted_3yr_pct": 65.6,
+        "weighted_5yr_pct": 102.0,
+        "median_1yr_pct": 20,
+        "best_1yr": 195,
+        "worst_1yr": -27,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "SUPN",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": "bubble-era"
+      },
+      "matches": [
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.581,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -28.0,
+        "weighted_3yr_pct": -85.0,
+        "weighted_5yr_pct": -75.0,
+        "median_1yr_pct": -28,
+        "best_1yr": -28,
+        "worst_1yr": -28,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "LPG",
+      "opts": {
+        "sector_filter": "same",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "XOM_2014",
+          "similarity": 0.704,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": true
+        },
+        {
+          "match_key": "XOM_2020",
+          "similarity": 0.524,
+          "era_bucket": "2019-2020 (pre-COVID / COVID)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 13.0,
+        "weighted_3yr_pct": 72.1,
+        "weighted_5yr_pct": 76.6,
+        "median_1yr_pct": 60,
+        "best_1yr": 60,
+        "worst_1yr": -22,
+        "contributing_count": 2,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "LPG",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.808,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.767,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.748,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.741,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        },
+        {
+          "match_key": "HD_2011",
+          "similarity": 0.734,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 117.8,
+        "weighted_3yr_pct": 143.6,
+        "weighted_5yr_pct": 418.2,
+        "median_1yr_pct": 145,
+        "best_1yr": 230,
+        "worst_1yr": -27,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "LPG",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.808,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.772,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.767,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "KO_2016",
+          "similarity": 0.765,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "PG_2018",
+          "similarity": 0.749,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 95.9,
+        "weighted_3yr_pct": 108.4,
+        "weighted_5yr_pct": 320.2,
+        "median_1yr_pct": 28,
+        "best_1yr": 230,
+        "worst_1yr": -2,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "LPG",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": "bubble-era"
+      },
+      "matches": [
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.684,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
         }
       ],
       "agg": {
@@ -203,27 +521,27 @@
       "matches": [
         {
           "match_key": "JPM_2015",
-          "similarity": 0.712,
+          "similarity": 0.72,
           "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": true
         },
         {
           "match_key": "C_2008",
-          "similarity": 0.668,
+          "similarity": 0.67,
           "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": true
         },
         {
           "match_key": "BAC_2011",
-          "similarity": 0.591,
+          "similarity": 0.595,
           "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": true
         }
       ],
       "agg": {
-        "weighted_1yr_pct": -43.4,
-        "weighted_3yr_pct": 25.9,
-        "weighted_5yr_pct": 82.6,
+        "weighted_1yr_pct": -43.3,
+        "weighted_3yr_pct": 26.0,
+        "weighted_5yr_pct": 82.7,
         "median_1yr_pct": -55,
         "best_1yr": 8,
         "worst_1yr": -88,
@@ -241,42 +559,42 @@
       "matches": [
         {
           "match_key": "META_2022",
-          "similarity": 0.803,
+          "similarity": 0.816,
           "era_bucket": "2021-2022 (post-COVID + correction)",
           "same_sector": false
         },
         {
-          "match_key": "NVDA_2016",
-          "similarity": 0.781,
+          "match_key": "KO_2016",
+          "similarity": 0.785,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
           "match_key": "UNH_2012",
-          "similarity": 0.754,
+          "similarity": 0.758,
           "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": false
         },
         {
           "match_key": "AAPL_2008",
-          "similarity": 0.736,
+          "similarity": 0.745,
           "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": false
         },
         {
           "match_key": "CAT_2015",
-          "similarity": 0.732,
+          "similarity": 0.737,
           "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 130.0,
-        "weighted_3yr_pct": 175.6,
-        "weighted_5yr_pct": 445.8,
-        "median_1yr_pct": 145,
-        "best_1yr": 230,
-        "worst_1yr": 35,
+        "weighted_1yr_pct": 82.8,
+        "weighted_3yr_pct": 147.3,
+        "weighted_5yr_pct": 226.8,
+        "median_1yr_pct": 35,
+        "best_1yr": 195,
+        "worst_1yr": -2,
         "contributing_count": 5,
         "missing_count": 0
       }
@@ -291,39 +609,39 @@
       "matches": [
         {
           "match_key": "META_2022",
-          "similarity": 0.803,
+          "similarity": 0.816,
           "era_bucket": "2021-2022 (post-COVID + correction)",
           "same_sector": false
         },
         {
-          "match_key": "NVDA_2016",
-          "similarity": 0.781,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
           "match_key": "KO_2016",
-          "similarity": 0.775,
+          "similarity": 0.785,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
           "match_key": "JNJ_2017",
-          "similarity": 0.772,
+          "similarity": 0.781,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.779,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
           "match_key": "T_2017",
-          "similarity": 0.764,
+          "similarity": 0.77,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 86.0,
+        "weighted_1yr_pct": 85.7,
         "weighted_3yr_pct": 93.1,
-        "weighted_5yr_pct": 288.6,
+        "weighted_5yr_pct": 286.6,
         "median_1yr_pct": 20,
         "best_1yr": 230,
         "worst_1yr": -20,
@@ -341,7 +659,7 @@
       "matches": [
         {
           "match_key": "CSCO_1999",
-          "similarity": 0.663,
+          "similarity": 0.668,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": false
         }
@@ -358,183 +676,7 @@
       }
     },
     {
-      "ticker": "SNDK",
-      "opts": {
-        "sector_filter": "same",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "ZM_2020",
-          "similarity": 0.822,
-          "era_bucket": "2019-2020 (pre-COVID / COVID)",
-          "same_sector": true
-        },
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.701,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.669,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        },
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.54,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": true
-        },
-        {
-          "match_key": "CRM_2014",
-          "similarity": 0.46,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 62.6,
-        "weighted_3yr_pct": 49.6,
-        "weighted_5yr_pct": 312.0,
-        "median_1yr_pct": 35,
-        "best_1yr": 230,
-        "worst_1yr": -45,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "SNDK",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "ZM_2020",
-          "similarity": 0.822,
-          "era_bucket": "2019-2020 (pre-COVID / COVID)",
-          "same_sector": true
-        },
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.701,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.669,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        },
-        {
-          "match_key": "NFLX_2015",
-          "similarity": 0.587,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": false
-        },
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.54,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 54.0,
-        "weighted_3yr_pct": 50.6,
-        "weighted_5yr_pct": 348.2,
-        "median_1yr_pct": -8,
-        "best_1yr": 230,
-        "worst_1yr": -45,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "SNDK",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": false,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "ZM_2020",
-          "similarity": 0.822,
-          "era_bucket": "2019-2020 (pre-COVID / COVID)",
-          "same_sector": true
-        },
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.701,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.669,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        },
-        {
-          "match_key": "INTC_2000",
-          "similarity": 0.621,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        },
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.588,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 29.6,
-        "weighted_3yr_pct": -13.8,
-        "weighted_5yr_pct": 182.7,
-        "median_1yr_pct": -27,
-        "best_1yr": 230,
-        "worst_1yr": -45,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "SNDK",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": "bubble-era"
-      },
-      "matches": [
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.669,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": -28.0,
-        "weighted_3yr_pct": -85.0,
-        "weighted_5yr_pct": -75.0,
-        "median_1yr_pct": -28,
-        "best_1yr": -28,
-        "worst_1yr": -28,
-        "contributing_count": 1,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "DAL",
+      "ticker": "CXW",
       "opts": {
         "sector_filter": "same",
         "dedupe_eras": true,
@@ -543,7 +685,7 @@
       "matches": [
         {
           "match_key": "CAT_2015",
-          "similarity": 0.922,
+          "similarity": 0.768,
           "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": true
         }
@@ -560,7 +702,7 @@
       }
     },
     {
-      "ticker": "DAL",
+      "ticker": "CXW",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": true,
@@ -568,49 +710,49 @@
       },
       "matches": [
         {
-          "match_key": "HD_2011",
-          "similarity": 0.941,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": false
-        },
-        {
-          "match_key": "COST_2015",
-          "similarity": 0.927,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": false
-        },
-        {
           "match_key": "AAPL_2008",
-          "similarity": 0.89,
+          "similarity": 0.779,
           "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": false
         },
         {
-          "match_key": "T_2017",
-          "similarity": 0.856,
+          "match_key": "HD_2011",
+          "similarity": 0.772,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": false
+        },
+        {
+          "match_key": "CAT_2015",
+          "similarity": 0.768,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": true
+        },
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.732,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
           "match_key": "META_2022",
-          "similarity": 0.776,
+          "similarity": 0.707,
           "era_bucket": "2021-2022 (post-COVID + correction)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 68.3,
-        "weighted_3yr_pct": 129.1,
-        "weighted_5yr_pct": 214.4,
-        "median_1yr_pct": 32,
-        "best_1yr": 195,
-        "worst_1yr": -20,
+        "weighted_1yr_pct": 125.3,
+        "weighted_3yr_pct": 168.4,
+        "weighted_5yr_pct": 436.5,
+        "median_1yr_pct": 145,
+        "best_1yr": 230,
+        "worst_1yr": 32,
         "contributing_count": 5,
         "missing_count": 0
       }
     },
     {
-      "ticker": "DAL",
+      "ticker": "CXW",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": false,
@@ -618,40 +760,40 @@
       },
       "matches": [
         {
+          "match_key": "AAPL_2008",
+          "similarity": 0.779,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
           "match_key": "HD_2011",
-          "similarity": 0.941,
+          "similarity": 0.772,
           "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": false
         },
         {
-          "match_key": "COST_2015",
-          "similarity": 0.927,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": false
-        },
-        {
           "match_key": "CAT_2015",
-          "similarity": 0.922,
+          "similarity": 0.768,
           "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": true
         },
         {
           "match_key": "XOM_2014",
-          "similarity": 0.921,
+          "similarity": 0.753,
           "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": false
         },
         {
-          "match_key": "AAPL_2008",
-          "similarity": 0.89,
-          "era_bucket": "2008-2009 (financial crisis)",
+          "match_key": "COST_2015",
+          "similarity": 0.739,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 38.6,
-        "weighted_3yr_pct": 87.3,
-        "weighted_5yr_pct": 172.0,
+        "weighted_1yr_pct": 40.2,
+        "weighted_3yr_pct": 89.5,
+        "weighted_5yr_pct": 176.1,
         "median_1yr_pct": 32,
         "best_1yr": 145,
         "worst_1yr": -22,
@@ -660,7 +802,7 @@
       }
     },
     {
-      "ticker": "DAL",
+      "ticker": "CXW",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": true,
@@ -669,7 +811,7 @@
       "matches": [
         {
           "match_key": "CSCO_1999",
-          "similarity": 0.693,
+          "similarity": 0.601,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": false
         }
@@ -686,7 +828,7 @@
       }
     },
     {
-      "ticker": "NEM",
+      "ticker": "RDN",
       "opts": {
         "sector_filter": "same",
         "dedupe_eras": true,
@@ -694,25 +836,37 @@
       },
       "matches": [
         {
-          "match_key": "FCX_2020",
-          "similarity": 0.617,
-          "era_bucket": "2019-2020 (pre-COVID / COVID)",
+          "match_key": "JPM_2015",
+          "similarity": 0.739,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": true
+        },
+        {
+          "match_key": "C_2008",
+          "similarity": 0.67,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": true
+        },
+        {
+          "match_key": "BAC_2011",
+          "similarity": 0.584,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": true
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 235.0,
-        "weighted_3yr_pct": 380.0,
-        "weighted_5yr_pct": 280.0,
-        "median_1yr_pct": 235,
-        "best_1yr": 235,
-        "worst_1yr": 235,
-        "contributing_count": 1,
+        "weighted_1yr_pct": -42.7,
+        "weighted_3yr_pct": 25.7,
+        "weighted_5yr_pct": 81.7,
+        "median_1yr_pct": -55,
+        "best_1yr": 8,
+        "worst_1yr": -88,
+        "contributing_count": 3,
         "missing_count": 0
       }
     },
     {
-      "ticker": "NEM",
+      "ticker": "RDN",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": true,
@@ -720,27 +874,21 @@
       },
       "matches": [
         {
-          "match_key": "JNJ_2017",
-          "similarity": 0.912,
+          "match_key": "AAPL_2008",
+          "similarity": 0.839,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "PG_2018",
+          "similarity": 0.832,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
-          "match_key": "INTC_2000",
-          "similarity": 0.878,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        },
-        {
           "match_key": "META_2022",
-          "similarity": 0.857,
+          "similarity": 0.83,
           "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        },
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.835,
-          "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": false
         },
         {
@@ -748,343 +896,27 @@
           "similarity": 0.817,
           "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 71.8,
-        "weighted_3yr_pct": 110.0,
-        "weighted_5yr_pct": 186.1,
-        "median_1yr_pct": 32,
-        "best_1yr": 195,
-        "worst_1yr": -27,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "NEM",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": false,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.912,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.892,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "KO_2016",
-          "similarity": 0.891,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "INTC_2000",
-          "similarity": 0.878,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        },
-        {
-          "match_key": "PG_2018",
-          "similarity": 0.876,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 50.0,
-        "weighted_3yr_pct": 36.8,
-        "weighted_5yr_pct": 234.6,
-        "median_1yr_pct": 20,
-        "best_1yr": 230,
-        "worst_1yr": -27,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "NEM",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": "bubble-era"
-      },
-      "matches": [
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.809,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": -28.0,
-        "weighted_3yr_pct": -85.0,
-        "weighted_5yr_pct": -75.0,
-        "median_1yr_pct": -28,
-        "best_1yr": -28,
-        "worst_1yr": -28,
-        "contributing_count": 1,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "INDV",
-      "opts": {
-        "sector_filter": "same",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.727,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "REGN_2011",
-          "similarity": 0.631,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 140.8,
-        "weighted_3yr_pct": 404.6,
-        "weighted_5yr_pct": 501.3,
-        "median_1yr_pct": 280,
-        "best_1yr": 280,
-        "worst_1yr": 20,
-        "contributing_count": 2,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "INDV",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.765,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "META_2022",
-          "similarity": 0.709,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        },
-        {
-          "match_key": "INTC_2000",
-          "similarity": 0.693,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        },
-        {
-          "match_key": "HD_2011",
-          "similarity": 0.679,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": false
-        },
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.669,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 117.8,
-        "weighted_3yr_pct": 142.6,
-        "weighted_5yr_pct": 420.2,
-        "median_1yr_pct": 145,
-        "best_1yr": 230,
-        "worst_1yr": -27,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "INDV",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": false,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.765,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.727,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "KO_2016",
-          "similarity": 0.726,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "META_2022",
-          "similarity": 0.709,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        },
-        {
-          "match_key": "PG_2018",
-          "similarity": 0.706,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 95.5,
-        "weighted_3yr_pct": 107.7,
-        "weighted_5yr_pct": 320.6,
-        "median_1yr_pct": 28,
-        "best_1yr": 230,
-        "worst_1yr": -2,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "INDV",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": "bubble-era"
-      },
-      "matches": [
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.66,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": -28.0,
-        "weighted_3yr_pct": -85.0,
-        "weighted_5yr_pct": -75.0,
-        "median_1yr_pct": -28,
-        "best_1yr": -28,
-        "worst_1yr": -28,
-        "contributing_count": 1,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "ETSY",
-      "opts": {
-        "sector_filter": "same",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "HD_2011",
-          "similarity": 0.739,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": true
-        },
-        {
-          "match_key": "AMZN_2008",
-          "similarity": 0.714,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": true
-        },
-        {
-          "match_key": "TSLA_2019",
-          "similarity": 0.585,
-          "era_bucket": "2019-2020 (pre-COVID / COVID)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 280.8,
-        "weighted_3yr_pct": 419.7,
-        "weighted_5yr_pct": 250.9,
-        "median_1yr_pct": 162,
-        "best_1yr": 740,
-        "worst_1yr": 32,
-        "contributing_count": 3,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "ETSY",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "KO_2016",
-          "similarity": 0.781,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "META_2022",
-          "similarity": 0.756,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        },
-        {
-          "match_key": "HD_2011",
-          "similarity": 0.739,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": true
-        },
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.737,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": false
         },
         {
           "match_key": "CAT_2015",
-          "similarity": 0.725,
+          "similarity": 0.805,
           "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 80.7,
-        "weighted_3yr_pct": 141.5,
-        "weighted_5yr_pct": 225.5,
+        "weighted_1yr_pct": 87.6,
+        "weighted_3yr_pct": 147.9,
+        "weighted_5yr_pct": 238.4,
         "median_1yr_pct": 35,
         "best_1yr": 195,
-        "worst_1yr": -2,
+        "worst_1yr": 28,
         "contributing_count": 5,
         "missing_count": 0
       }
     },
     {
-      "ticker": "ETSY",
+      "ticker": "RDN",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": false,
@@ -1092,793 +924,41 @@
       },
       "matches": [
         {
-          "match_key": "KO_2016",
-          "similarity": 0.781,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "T_2017",
-          "similarity": 0.768,
-          "era_bucket": "2016-2018 (late-cycle growth)",
+          "match_key": "AAPL_2008",
+          "similarity": 0.839,
+          "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": false
         },
         {
           "match_key": "PG_2018",
-          "similarity": 0.765,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.761,
+          "similarity": 0.832,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
           "match_key": "META_2022",
-          "similarity": 0.756,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 43.6,
-        "weighted_3yr_pct": 67.5,
-        "weighted_5yr_pct": 81.2,
-        "median_1yr_pct": 20,
-        "best_1yr": 195,
-        "worst_1yr": -20,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "ETSY",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": "bubble-era"
-      },
-      "matches": [
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.661,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": -28.0,
-        "weighted_3yr_pct": -85.0,
-        "weighted_5yr_pct": -75.0,
-        "median_1yr_pct": -28,
-        "best_1yr": -28,
-        "worst_1yr": -28,
-        "contributing_count": 1,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "NBIX",
-      "opts": {
-        "sector_filter": "same",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.908,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "UNH_2012",
-          "similarity": 0.739,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 26.7,
-        "weighted_3yr_pct": 59.3,
-        "weighted_5yr_pct": 101.3,
-        "median_1yr_pct": 35,
-        "best_1yr": 35,
-        "worst_1yr": 20,
-        "contributing_count": 2,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "NBIX",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "KO_2016",
-          "similarity": 0.914,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "INTC_2000",
-          "similarity": 0.872,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        },
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.867,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": false
-        },
-        {
-          "match_key": "META_2022",
-          "similarity": 0.866,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        },
-        {
-          "match_key": "HD_2011",
-          "similarity": 0.841,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 67.9,
-        "weighted_3yr_pct": 112.9,
-        "weighted_5yr_pct": 189.9,
-        "median_1yr_pct": 32,
-        "best_1yr": 195,
-        "worst_1yr": -27,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "NBIX",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": false,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "KO_2016",
-          "similarity": 0.914,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.908,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "PG_2018",
-          "similarity": 0.899,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "INTC_2000",
-          "similarity": 0.872,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        },
-        {
-          "match_key": "T_2017",
-          "similarity": 0.868,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 0.1,
-        "weighted_3yr_pct": -2.0,
-        "weighted_5yr_pct": 5.9,
-        "median_1yr_pct": -2,
-        "best_1yr": 28,
-        "worst_1yr": -27,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "NBIX",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": "bubble-era"
-      },
-      "matches": [
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.811,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": -28.0,
-        "weighted_3yr_pct": -85.0,
-        "weighted_5yr_pct": -75.0,
-        "median_1yr_pct": -28,
-        "best_1yr": -28,
-        "worst_1yr": -28,
-        "contributing_count": 1,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "UNIT",
-      "opts": {
-        "sector_filter": "same",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "PLD_2014",
-          "similarity": 0.484,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 18.0,
-        "weighted_3yr_pct": 65.0,
-        "weighted_5yr_pct": 145.0,
-        "median_1yr_pct": 18,
-        "best_1yr": 18,
-        "worst_1yr": 18,
-        "contributing_count": 1,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "UNIT",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.607,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": false
-        },
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.6,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "HD_2011",
-          "similarity": 0.593,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": false
-        },
-        {
-          "match_key": "META_2022",
-          "similarity": 0.591,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        },
-        {
-          "match_key": "CAT_2015",
-          "similarity": 0.578,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 128.1,
-        "weighted_3yr_pct": 170.8,
-        "weighted_5yr_pct": 444.5,
-        "median_1yr_pct": 145,
-        "best_1yr": 230,
-        "worst_1yr": 32,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "UNIT",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": false,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.607,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": false
-        },
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.6,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "HD_2011",
-          "similarity": 0.593,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": false
-        },
-        {
-          "match_key": "META_2022",
-          "similarity": 0.591,
+          "similarity": 0.83,
           "era_bucket": "2021-2022 (post-COVID + correction)",
           "same_sector": false
         },
         {
           "match_key": "T_2017",
-          "similarity": 0.584,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 117.2,
-        "weighted_3yr_pct": 151.6,
-        "weighted_5yr_pct": 413.4,
-        "median_1yr_pct": 145,
-        "best_1yr": 230,
-        "worst_1yr": -20,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "UNIT",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": "bubble-era"
-      },
-      "matches": [
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.501,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": -28.0,
-        "weighted_3yr_pct": -85.0,
-        "weighted_5yr_pct": -75.0,
-        "median_1yr_pct": -28,
-        "best_1yr": -28,
-        "worst_1yr": -28,
-        "contributing_count": 1,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "LPG",
-      "opts": {
-        "sector_filter": "same",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "XOM_2014",
-          "similarity": 0.734,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": true
-        },
-        {
-          "match_key": "XOM_2020",
-          "similarity": 0.562,
-          "era_bucket": "2019-2020 (pre-COVID / COVID)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 13.6,
-        "weighted_3yr_pct": 73.9,
-        "weighted_5yr_pct": 78.6,
-        "median_1yr_pct": 60,
-        "best_1yr": 60,
-        "worst_1yr": -22,
-        "contributing_count": 2,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "LPG",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.834,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "META_2022",
-          "similarity": 0.782,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        },
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.78,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": false
-        },
-        {
-          "match_key": "INTC_2000",
-          "similarity": 0.771,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        },
-        {
-          "match_key": "HD_2011",
-          "similarity": 0.768,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 117.2,
-        "weighted_3yr_pct": 143.0,
-        "weighted_5yr_pct": 417.2,
-        "median_1yr_pct": 145,
-        "best_1yr": 230,
-        "worst_1yr": -27,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "LPG",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": false,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.834,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.799,
+          "similarity": 0.826,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
           "match_key": "KO_2016",
-          "similarity": 0.791,
+          "similarity": 0.824,
           "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "PG_2018",
-          "similarity": 0.787,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "META_2022",
-          "similarity": 0.782,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 95.4,
-        "weighted_3yr_pct": 107.7,
-        "weighted_5yr_pct": 319.1,
+        "weighted_1yr_pct": 69.5,
+        "weighted_3yr_pct": 115.1,
+        "weighted_5yr_pct": 174.0,
         "median_1yr_pct": 28,
-        "best_1yr": 230,
-        "worst_1yr": -2,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "LPG",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": "bubble-era"
-      },
-      "matches": [
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.725,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": -28.0,
-        "weighted_3yr_pct": -85.0,
-        "weighted_5yr_pct": -75.0,
-        "median_1yr_pct": -28,
-        "best_1yr": -28,
-        "worst_1yr": -28,
-        "contributing_count": 1,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "WDC",
-      "opts": {
-        "sector_filter": "same",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.774,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.704,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        },
-        {
-          "match_key": "ZM_2020",
-          "similarity": 0.642,
-          "era_bucket": "2019-2020 (pre-COVID / COVID)",
-          "same_sector": true
-        },
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.595,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": true
-        },
-        {
-          "match_key": "CRM_2014",
-          "similarity": 0.48,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 72.8,
-        "weighted_3yr_pct": 62.0,
-        "weighted_5yr_pct": 350.6,
-        "median_1yr_pct": 35,
-        "best_1yr": 230,
-        "worst_1yr": -45,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "WDC",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.774,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.704,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        },
-        {
-          "match_key": "ZM_2020",
-          "similarity": 0.642,
-          "era_bucket": "2019-2020 (pre-COVID / COVID)",
-          "same_sector": true
-        },
-        {
-          "match_key": "NFLX_2015",
-          "similarity": 0.622,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": false
-        },
-        {
-          "match_key": "HD_2011",
-          "similarity": 0.602,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 43.0,
-        "weighted_3yr_pct": 34.1,
-        "weighted_5yr_pct": 335.7,
-        "median_1yr_pct": -8,
-        "best_1yr": 230,
-        "worst_1yr": -45,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "WDC",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": false,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "NVDA_2016",
-          "similarity": 0.774,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.704,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        },
-        {
-          "match_key": "INTC_2000",
-          "similarity": 0.683,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        },
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.65,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "ZM_2020",
-          "similarity": 0.642,
-          "era_bucket": "2019-2020 (pre-COVID / COVID)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 35.9,
-        "weighted_3yr_pct": -7.6,
-        "weighted_5yr_pct": 206.4,
-        "median_1yr_pct": -27,
-        "best_1yr": 230,
-        "worst_1yr": -45,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "WDC",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": "bubble-era"
-      },
-      "matches": [
-        {
-          "match_key": "CSCO_1999",
-          "similarity": 0.704,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": -28.0,
-        "weighted_3yr_pct": -85.0,
-        "weighted_5yr_pct": -75.0,
-        "median_1yr_pct": -28,
-        "best_1yr": -28,
-        "worst_1yr": -28,
-        "contributing_count": 1,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "SM",
-      "opts": {
-        "sector_filter": "same",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "XOM_2014",
-          "similarity": 0.759,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": true
-        },
-        {
-          "match_key": "XOM_2020",
-          "similarity": 0.624,
-          "era_bucket": "2019-2020 (pre-COVID / COVID)",
-          "same_sector": true
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 15.0,
-        "weighted_3yr_pct": 78.4,
-        "weighted_5yr_pct": 83.6,
-        "median_1yr_pct": 60,
-        "best_1yr": 60,
-        "worst_1yr": -22,
-        "contributing_count": 2,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "SM",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": true,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "META_2022",
-          "similarity": 0.843,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        },
-        {
-          "match_key": "T_2017",
-          "similarity": 0.834,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "HD_2011",
-          "similarity": 0.791,
-          "era_bucket": "2010-2012 (post-crisis recovery)",
-          "same_sector": false
-        },
-        {
-          "match_key": "AAPL_2008",
-          "similarity": 0.786,
-          "era_bucket": "2008-2009 (financial crisis)",
-          "same_sector": false
-        },
-        {
-          "match_key": "CRM_2014",
-          "similarity": 0.778,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 77.9,
-        "weighted_3yr_pct": 132.8,
-        "weighted_5yr_pct": 227.0,
-        "median_1yr_pct": 35,
         "best_1yr": 195,
         "worst_1yr": -20,
         "contributing_count": 5,
@@ -1886,57 +966,7 @@
       }
     },
     {
-      "ticker": "SM",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": false,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "META_2022",
-          "similarity": 0.843,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        },
-        {
-          "match_key": "T_2017",
-          "similarity": 0.834,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.825,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "KO_2016",
-          "similarity": 0.823,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "PG_2018",
-          "similarity": 0.819,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 44.8,
-        "weighted_3yr_pct": 68.9,
-        "weighted_5yr_pct": 82.8,
-        "median_1yr_pct": 20,
-        "best_1yr": 195,
-        "worst_1yr": -20,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "SM",
+      "ticker": "RDN",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": true,
@@ -1945,7 +975,7 @@
       "matches": [
         {
           "match_key": "CSCO_1999",
-          "similarity": 0.733,
+          "similarity": 0.717,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": false
         }
@@ -1971,7 +1001,7 @@
       "matches": [
         {
           "match_key": "NEE_2017",
-          "similarity": 0.769,
+          "similarity": 0.761,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": true
         }
@@ -1997,42 +1027,42 @@
       "matches": [
         {
           "match_key": "AAPL_2008",
-          "similarity": 0.925,
+          "similarity": 0.927,
           "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": false
         },
         {
-          "match_key": "PG_2018",
-          "similarity": 0.893,
+          "match_key": "KO_2016",
+          "similarity": 0.894,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
           "match_key": "HD_2011",
-          "similarity": 0.886,
+          "similarity": 0.89,
           "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": false
         },
         {
           "match_key": "CAT_2015",
-          "similarity": 0.869,
+          "similarity": 0.875,
           "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": false
         },
         {
-          "match_key": "INTC_2000",
+          "match_key": "META_2022",
           "similarity": 0.833,
-          "era_bucket": "1999-2001 (dot-com peak)",
+          "era_bucket": "2021-2022 (post-COVID + correction)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 44.3,
-        "weighted_3yr_pct": 79.4,
-        "weighted_5yr_pct": 165.6,
-        "median_1yr_pct": 32,
-        "best_1yr": 145,
-        "worst_1yr": -27,
+        "weighted_1yr_pct": 80.1,
+        "weighted_3yr_pct": 141.3,
+        "weighted_5yr_pct": 228.1,
+        "median_1yr_pct": 35,
+        "best_1yr": 195,
+        "worst_1yr": -2,
         "contributing_count": 5,
         "missing_count": 0
       }
@@ -2047,41 +1077,41 @@
       "matches": [
         {
           "match_key": "AAPL_2008",
-          "similarity": 0.925,
+          "similarity": 0.927,
           "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": false
         },
         {
-          "match_key": "PG_2018",
-          "similarity": 0.893,
+          "match_key": "KO_2016",
+          "similarity": 0.894,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
-          "match_key": "KO_2016",
-          "similarity": 0.893,
+          "match_key": "PG_2018",
+          "similarity": 0.89,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
           "match_key": "HD_2011",
-          "similarity": 0.886,
+          "similarity": 0.89,
           "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": false
         },
         {
-          "match_key": "AMZN_2008",
-          "similarity": 0.869,
-          "era_bucket": "2008-2009 (financial crisis)",
+          "match_key": "CAT_2015",
+          "similarity": 0.875,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 73.1,
-        "weighted_3yr_pct": 127.4,
-        "weighted_5yr_pct": 215.6,
+        "weighted_1yr_pct": 48.4,
+        "weighted_3yr_pct": 97.3,
+        "weighted_5yr_pct": 181.6,
         "median_1yr_pct": 32,
-        "best_1yr": 162,
+        "best_1yr": 145,
         "worst_1yr": -2,
         "contributing_count": 5,
         "missing_count": 0
@@ -2097,7 +1127,7 @@
       "matches": [
         {
           "match_key": "CSCO_1999",
-          "similarity": 0.772,
+          "similarity": 0.754,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": false
         }
@@ -2114,7 +1144,7 @@
       }
     },
     {
-      "ticker": "MO",
+      "ticker": "INSW",
       "opts": {
         "sector_filter": "same",
         "dedupe_eras": true,
@@ -2122,31 +1152,839 @@
       },
       "matches": [
         {
-          "match_key": "KO_2016",
-          "similarity": 0.763,
-          "era_bucket": "2016-2018 (late-cycle growth)",
+          "match_key": "XOM_2014",
+          "similarity": 0.679,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": true
         },
         {
-          "match_key": "COST_2015",
-          "similarity": 0.603,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "match_key": "XOM_2020",
+          "similarity": 0.488,
+          "era_bucket": "2019-2020 (pre-COVID / COVID)",
           "same_sector": true
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 2.0,
-        "weighted_3yr_pct": 47.1,
-        "weighted_5yr_pct": 74.1,
-        "median_1yr_pct": 7,
-        "best_1yr": 7,
-        "worst_1yr": -2,
+        "weighted_1yr_pct": 12.3,
+        "weighted_3yr_pct": 69.9,
+        "weighted_5yr_pct": 74.2,
+        "median_1yr_pct": 60,
+        "best_1yr": 60,
+        "worst_1yr": -22,
         "contributing_count": 2,
         "missing_count": 0
       }
     },
     {
-      "ticker": "MO",
+      "ticker": "INSW",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.798,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.728,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.726,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.724,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "HD_2011",
+          "similarity": 0.706,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 117.7,
+        "weighted_3yr_pct": 142.7,
+        "weighted_5yr_pct": 420.6,
+        "median_1yr_pct": 145,
+        "best_1yr": 230,
+        "worst_1yr": -27,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "INSW",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.798,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.745,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "KO_2016",
+          "similarity": 0.736,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.728,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.726,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 85.5,
+        "weighted_3yr_pct": 83.8,
+        "weighted_5yr_pct": 295.8,
+        "median_1yr_pct": 20,
+        "best_1yr": 230,
+        "worst_1yr": -27,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "INSW",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": "bubble-era"
+      },
+      "matches": [
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.682,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -28.0,
+        "weighted_3yr_pct": -85.0,
+        "weighted_5yr_pct": -75.0,
+        "median_1yr_pct": -28,
+        "best_1yr": -28,
+        "worst_1yr": -28,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "PTGX",
+      "opts": {
+        "sector_filter": "same",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.565,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "UNH_2012",
+          "similarity": 0.443,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 26.6,
+        "weighted_3yr_pct": 58.4,
+        "weighted_5yr_pct": 99.7,
+        "median_1yr_pct": 35,
+        "best_1yr": 35,
+        "worst_1yr": 20,
+        "contributing_count": 2,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "PTGX",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "ZM_2020",
+          "similarity": 0.669,
+          "era_bucket": "2019-2020 (pre-COVID / COVID)",
+          "same_sector": false
+        },
+        {
+          "match_key": "MSFT_2000",
+          "similarity": 0.591,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        },
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.589,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.54,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.532,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 90.2,
+        "weighted_3yr_pct": 102.0,
+        "weighted_5yr_pct": 339.3,
+        "median_1yr_pct": 145,
+        "best_1yr": 230,
+        "worst_1yr": -45,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "PTGX",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "ZM_2020",
+          "similarity": 0.669,
+          "era_bucket": "2019-2020 (pre-COVID / COVID)",
+          "same_sector": false
+        },
+        {
+          "match_key": "MSFT_2000",
+          "similarity": 0.591,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        },
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.589,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.585,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.579,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 16.3,
+        "weighted_3yr_pct": -26.4,
+        "weighted_5yr_pct": 159.8,
+        "median_1yr_pct": -28,
+        "best_1yr": 230,
+        "worst_1yr": -45,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "PTGX",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": "bubble-era"
+      },
+      "matches": [
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.585,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -28.0,
+        "weighted_3yr_pct": -85.0,
+        "weighted_5yr_pct": -75.0,
+        "median_1yr_pct": -28,
+        "best_1yr": -28,
+        "worst_1yr": -28,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "HCI",
+      "opts": {
+        "sector_filter": "same",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "JPM_2015",
+          "similarity": 0.736,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": true
+        },
+        {
+          "match_key": "C_2008",
+          "similarity": 0.656,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": true
+        },
+        {
+          "match_key": "BAC_2011",
+          "similarity": 0.579,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -42.5,
+        "weighted_3yr_pct": 26.0,
+        "weighted_5yr_pct": 82.1,
+        "median_1yr_pct": -55,
+        "best_1yr": 8,
+        "worst_1yr": -88,
+        "contributing_count": 3,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "HCI",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.848,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "KO_2016",
+          "similarity": 0.845,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.841,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "HD_2011",
+          "similarity": 0.828,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": false
+        },
+        {
+          "match_key": "CAT_2015",
+          "similarity": 0.822,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 81.4,
+        "weighted_3yr_pct": 142.6,
+        "weighted_5yr_pct": 227.9,
+        "median_1yr_pct": 35,
+        "best_1yr": 195,
+        "worst_1yr": -2,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "HCI",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.848,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "KO_2016",
+          "similarity": 0.845,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.841,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "PG_2018",
+          "similarity": 0.835,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.832,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 77.4,
+        "weighted_3yr_pct": 125.0,
+        "weighted_5yr_pct": 187.8,
+        "median_1yr_pct": 28,
+        "best_1yr": 195,
+        "worst_1yr": -2,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "HCI",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": "bubble-era"
+      },
+      "matches": [
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.705,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -28.0,
+        "weighted_3yr_pct": -85.0,
+        "weighted_5yr_pct": -75.0,
+        "median_1yr_pct": -28,
+        "best_1yr": -28,
+        "worst_1yr": -28,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "SNDK",
+      "opts": {
+        "sector_filter": "same",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "ZM_2020",
+          "similarity": 0.641,
+          "era_bucket": "2019-2020 (pre-COVID / COVID)",
+          "same_sector": true
+        },
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.626,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.577,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": true
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.561,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": true
+        },
+        {
+          "match_key": "CRM_2014",
+          "similarity": 0.454,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 68.8,
+        "weighted_3yr_pct": 62.9,
+        "weighted_5yr_pct": 332.7,
+        "median_1yr_pct": 35,
+        "best_1yr": 230,
+        "worst_1yr": -45,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "SNDK",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "ZM_2020",
+          "similarity": 0.641,
+          "era_bucket": "2019-2020 (pre-COVID / COVID)",
+          "same_sector": true
+        },
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.626,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.577,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": true
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.561,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": true
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.557,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 97.7,
+        "weighted_3yr_pct": 101.9,
+        "weighted_5yr_pct": 351.4,
+        "median_1yr_pct": 145,
+        "best_1yr": 230,
+        "worst_1yr": -45,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "SNDK",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "ZM_2020",
+          "similarity": 0.641,
+          "era_bucket": "2019-2020 (pre-COVID / COVID)",
+          "same_sector": true
+        },
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.626,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.58,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.577,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": true
+        },
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.567,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 31.9,
+        "weighted_3yr_pct": -10.8,
+        "weighted_5yr_pct": 189.0,
+        "median_1yr_pct": -27,
+        "best_1yr": 230,
+        "worst_1yr": -45,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "SNDK",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": "bubble-era"
+      },
+      "matches": [
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.567,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -28.0,
+        "weighted_3yr_pct": -85.0,
+        "weighted_5yr_pct": -75.0,
+        "median_1yr_pct": -28,
+        "best_1yr": -28,
+        "worst_1yr": -28,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "EMBC",
+      "opts": {
+        "sector_filter": "same",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.645,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "UNH_2012",
+          "similarity": 0.635,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 27.4,
+        "weighted_3yr_pct": 63.6,
+        "weighted_5yr_pct": 109.3,
+        "median_1yr_pct": 35,
+        "best_1yr": 35,
+        "worst_1yr": 20,
+        "contributing_count": 2,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "EMBC",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "CAT_2015",
+          "similarity": 0.719,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": false
+        },
+        {
+          "match_key": "HD_2011",
+          "similarity": 0.717,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": false
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.699,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "T_2017",
+          "similarity": 0.696,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.69,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 76.7,
+        "weighted_3yr_pct": 129.8,
+        "weighted_5yr_pct": 211.3,
+        "median_1yr_pct": 35,
+        "best_1yr": 195,
+        "worst_1yr": -20,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "EMBC",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "CAT_2015",
+          "similarity": 0.719,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": false
+        },
+        {
+          "match_key": "HD_2011",
+          "similarity": 0.717,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": false
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.699,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "T_2017",
+          "similarity": 0.696,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.69,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 76.7,
+        "weighted_3yr_pct": 129.8,
+        "weighted_5yr_pct": 211.3,
+        "median_1yr_pct": 35,
+        "best_1yr": 195,
+        "worst_1yr": -20,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "EMBC",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": "bubble-era"
+      },
+      "matches": [
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.515,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -28.0,
+        "weighted_3yr_pct": -85.0,
+        "weighted_5yr_pct": -75.0,
+        "median_1yr_pct": -28,
+        "best_1yr": -28,
+        "worst_1yr": -28,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "NEM",
+      "opts": {
+        "sector_filter": "same",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "FCX_2020",
+          "similarity": 0.63,
+          "era_bucket": "2019-2020 (pre-COVID / COVID)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 235.0,
+        "weighted_3yr_pct": 380.0,
+        "weighted_5yr_pct": 280.0,
+        "median_1yr_pct": 235,
+        "best_1yr": 235,
+        "worst_1yr": 235,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "NEM",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": true,
@@ -2155,39 +1993,89 @@
       "matches": [
         {
           "match_key": "JNJ_2017",
-          "similarity": 0.788,
+          "similarity": 0.932,
           "era_bucket": "2016-2018 (late-cycle growth)",
           "same_sector": false
         },
         {
           "match_key": "META_2022",
-          "similarity": 0.776,
+          "similarity": 0.908,
           "era_bucket": "2021-2022 (post-COVID + correction)",
           "same_sector": false
         },
         {
           "match_key": "INTC_2000",
-          "similarity": 0.752,
+          "similarity": 0.873,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": false
         },
         {
-          "match_key": "JPM_2015",
-          "similarity": 0.689,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "match_key": "AAPL_2008",
+          "similarity": 0.863,
+          "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": false
         },
         {
-          "match_key": "AAPL_2008",
-          "similarity": 0.688,
-          "era_bucket": "2008-2009 (financial crisis)",
+          "match_key": "HD_2011",
+          "similarity": 0.83,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 68.3,
-        "weighted_3yr_pct": 100.5,
-        "weighted_5yr_pct": 160.9,
+        "weighted_1yr_pct": 73.5,
+        "weighted_3yr_pct": 112.6,
+        "weighted_5yr_pct": 189.1,
+        "median_1yr_pct": 32,
+        "best_1yr": 195,
+        "worst_1yr": -27,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "NEM",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.932,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "KO_2016",
+          "similarity": 0.918,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.908,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "PG_2018",
+          "similarity": 0.899,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.873,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 43.1,
+        "weighted_3yr_pct": 60.4,
+        "weighted_5yr_pct": 78.7,
         "median_1yr_pct": 20,
         "best_1yr": 195,
         "worst_1yr": -27,
@@ -2196,57 +2084,7 @@
       }
     },
     {
-      "ticker": "MO",
-      "opts": {
-        "sector_filter": "any",
-        "dedupe_eras": false,
-        "tag_filter": null
-      },
-      "matches": [
-        {
-          "match_key": "JNJ_2017",
-          "similarity": 0.788,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": false
-        },
-        {
-          "match_key": "META_2022",
-          "similarity": 0.776,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": false
-        },
-        {
-          "match_key": "KO_2016",
-          "similarity": 0.763,
-          "era_bucket": "2016-2018 (late-cycle growth)",
-          "same_sector": true
-        },
-        {
-          "match_key": "INTC_2000",
-          "similarity": 0.752,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        },
-        {
-          "match_key": "MSFT_2000",
-          "similarity": 0.752,
-          "era_bucket": "1999-2001 (dot-com peak)",
-          "same_sector": false
-        }
-      ],
-      "agg": {
-        "weighted_1yr_pct": 29.9,
-        "weighted_3yr_pct": 41.8,
-        "weighted_5yr_pct": 54.9,
-        "median_1yr_pct": -2,
-        "best_1yr": 195,
-        "worst_1yr": -41,
-        "contributing_count": 5,
-        "missing_count": 0
-      }
-    },
-    {
-      "ticker": "MO",
+      "ticker": "NEM",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": true,
@@ -2255,7 +2093,7 @@
       "matches": [
         {
           "match_key": "CSCO_1999",
-          "similarity": 0.676,
+          "similarity": 0.781,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": false
         }
@@ -2272,7 +2110,7 @@
       }
     },
     {
-      "ticker": "APP",
+      "ticker": "PDD",
       "opts": {
         "sector_filter": "same",
         "dedupe_eras": true,
@@ -2280,28 +2118,344 @@
       },
       "matches": [
         {
-          "match_key": "META_2022",
-          "similarity": 0.751,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "match_key": "HD_2011",
+          "similarity": 0.887,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": true
+        },
+        {
+          "match_key": "AMZN_2008",
+          "similarity": 0.8,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": true
+        },
+        {
+          "match_key": "F_2020",
+          "similarity": 0.696,
+          "era_bucket": "2019-2020 (pre-COVID / COVID)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 108.6,
+        "weighted_3yr_pct": 171.6,
+        "weighted_5yr_pct": 185.8,
+        "median_1yr_pct": 145,
+        "best_1yr": 162,
+        "worst_1yr": 32,
+        "contributing_count": 3,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "PDD",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "HD_2011",
+          "similarity": 0.887,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": true
         },
         {
           "match_key": "T_2017",
-          "similarity": 0.707,
+          "similarity": 0.882,
           "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "CAT_2015",
+          "similarity": 0.876,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.856,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.855,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 76.3,
+        "weighted_3yr_pct": 129.0,
+        "weighted_5yr_pct": 209.8,
+        "median_1yr_pct": 35,
+        "best_1yr": 195,
+        "worst_1yr": -20,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "PDD",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "HD_2011",
+          "similarity": 0.887,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": true
         },
         {
-          "match_key": "NFLX_2015",
-          "similarity": 0.699,
+          "match_key": "T_2017",
+          "similarity": 0.882,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "CAT_2015",
+          "similarity": 0.876,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": false
+        },
+        {
+          "match_key": "XOM_2014",
+          "similarity": 0.87,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.856,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 43.3,
+        "weighted_3yr_pct": 72.1,
+        "weighted_5yr_pct": 106.2,
+        "median_1yr_pct": 32,
+        "best_1yr": 195,
+        "worst_1yr": -22,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "PDD",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": "bubble-era"
+      },
+      "matches": [
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.663,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -28.0,
+        "weighted_3yr_pct": -85.0,
+        "weighted_5yr_pct": -75.0,
+        "median_1yr_pct": -28,
+        "best_1yr": -28,
+        "worst_1yr": -28,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "LTC",
+      "opts": {
+        "sector_filter": "same",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "PLD_2014",
+          "similarity": 0.694,
           "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": true
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 58.7,
-        "weighted_3yr_pct": 111.3,
-        "weighted_5yr_pct": 234.4,
+        "weighted_1yr_pct": 18.0,
+        "weighted_3yr_pct": 65.0,
+        "weighted_5yr_pct": 145.0,
+        "median_1yr_pct": 18,
+        "best_1yr": 18,
+        "worst_1yr": 18,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "LTC",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.798,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.797,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.782,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        },
+        {
+          "match_key": "INTC_2000",
+          "similarity": 0.768,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        },
+        {
+          "match_key": "HD_2011",
+          "similarity": 0.761,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 116.5,
+        "weighted_3yr_pct": 143.6,
+        "weighted_5yr_pct": 411.9,
+        "median_1yr_pct": 145,
+        "best_1yr": 230,
+        "worst_1yr": -27,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "LTC",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "NVDA_2016",
+          "similarity": 0.798,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.797,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "JNJ_2017",
+          "similarity": 0.793,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "KO_2016",
+          "similarity": 0.792,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "PG_2018",
+          "similarity": 0.783,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 84.6,
+        "weighted_3yr_pct": 102.0,
+        "weighted_5yr_pct": 344.8,
+        "median_1yr_pct": 28,
+        "best_1yr": 230,
+        "worst_1yr": -2,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "LTC",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": "bubble-era"
+      },
+      "matches": [
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.7,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -28.0,
+        "weighted_3yr_pct": -85.0,
+        "weighted_5yr_pct": -75.0,
+        "median_1yr_pct": -28,
+        "best_1yr": -28,
+        "worst_1yr": -28,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "QNST",
+      "opts": {
+        "sector_filter": "same",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "T_2017",
+          "similarity": 0.783,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "NFLX_2015",
+          "similarity": 0.752,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": true
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.718,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 52.5,
+        "weighted_3yr_pct": 103.1,
+        "weighted_5yr_pct": 228.2,
         "median_1yr_pct": -8,
         "best_1yr": 195,
         "worst_1yr": -20,
@@ -2310,7 +2464,7 @@
       }
     },
     {
-      "ticker": "APP",
+      "ticker": "QNST",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": true,
@@ -2318,49 +2472,49 @@
       },
       "matches": [
         {
-          "match_key": "MSFT_2000",
-          "similarity": 0.892,
-          "era_bucket": "1999-2001 (dot-com peak)",
+          "match_key": "COST_2015",
+          "similarity": 0.868,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": false
         },
         {
-          "match_key": "JNJ_2017",
-          "similarity": 0.81,
-          "era_bucket": "2016-2018 (late-cycle growth)",
+          "match_key": "HD_2011",
+          "similarity": 0.865,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": false
-        },
-        {
-          "match_key": "META_2022",
-          "similarity": 0.751,
-          "era_bucket": "2021-2022 (post-COVID + correction)",
-          "same_sector": true
         },
         {
           "match_key": "AAPL_2008",
-          "similarity": 0.712,
+          "similarity": 0.843,
           "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": false
         },
         {
-          "match_key": "PLD_2014",
-          "similarity": 0.702,
-          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "match_key": "PG_2018",
+          "similarity": 0.786,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "FCX_2020",
+          "similarity": 0.723,
+          "era_bucket": "2019-2020 (pre-COVID / COVID)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": 62.6,
-        "weighted_3yr_pct": 105.6,
-        "weighted_5yr_pct": 172.4,
-        "median_1yr_pct": 20,
-        "best_1yr": 195,
-        "worst_1yr": -41,
+        "weighted_1yr_pct": 85.2,
+        "weighted_3yr_pct": 163.5,
+        "weighted_5yr_pct": 232.9,
+        "median_1yr_pct": 32,
+        "best_1yr": 235,
+        "worst_1yr": 7,
         "contributing_count": 5,
         "missing_count": 0
       }
     },
     {
-      "ticker": "APP",
+      "ticker": "QNST",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": false,
@@ -2368,49 +2522,49 @@
       },
       "matches": [
         {
-          "match_key": "MSFT_2000",
-          "similarity": 0.892,
-          "era_bucket": "1999-2001 (dot-com peak)",
+          "match_key": "COST_2015",
+          "similarity": 0.868,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": false
         },
         {
-          "match_key": "INTC_2000",
-          "similarity": 0.86,
-          "era_bucket": "1999-2001 (dot-com peak)",
+          "match_key": "HD_2011",
+          "similarity": 0.865,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
           "same_sector": false
         },
         {
-          "match_key": "CSCO_1999",
-          "similarity": 0.828,
-          "era_bucket": "1999-2001 (dot-com peak)",
+          "match_key": "CAT_2015",
+          "similarity": 0.858,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
           "same_sector": false
         },
         {
-          "match_key": "JNJ_2017",
-          "similarity": 0.81,
-          "era_bucket": "2016-2018 (late-cycle growth)",
+          "match_key": "AAPL_2008",
+          "similarity": 0.843,
+          "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": false
         },
         {
-          "match_key": "KO_2016",
-          "similarity": 0.789,
-          "era_bucket": "2016-2018 (late-cycle growth)",
+          "match_key": "AMZN_2008",
+          "similarity": 0.837,
+          "era_bucket": "2008-2009 (financial crisis)",
           "same_sector": false
         }
       ],
       "agg": {
-        "weighted_1yr_pct": -16.4,
-        "weighted_3yr_pct": -33.7,
-        "weighted_5yr_pct": -26.7,
-        "median_1yr_pct": -27,
-        "best_1yr": 20,
-        "worst_1yr": -41,
+        "weighted_1yr_pct": 75.3,
+        "weighted_3yr_pct": 139.0,
+        "weighted_5yr_pct": 238.6,
+        "median_1yr_pct": 35,
+        "best_1yr": 162,
+        "worst_1yr": 7,
         "contributing_count": 5,
         "missing_count": 0
       }
     },
     {
-      "ticker": "APP",
+      "ticker": "QNST",
       "opts": {
         "sector_filter": "any",
         "dedupe_eras": true,
@@ -2419,7 +2573,165 @@
       "matches": [
         {
           "match_key": "CSCO_1999",
-          "similarity": 0.828,
+          "similarity": 0.653,
+          "era_bucket": "1999-2001 (dot-com peak)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": -28.0,
+        "weighted_3yr_pct": -85.0,
+        "weighted_5yr_pct": -75.0,
+        "median_1yr_pct": -28,
+        "best_1yr": -28,
+        "worst_1yr": -28,
+        "contributing_count": 1,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "CELH",
+      "opts": {
+        "sector_filter": "same",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "PG_2018",
+          "similarity": 0.903,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "COST_2015",
+          "similarity": 0.841,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 17.9,
+        "weighted_3yr_pct": 62.1,
+        "weighted_5yr_pct": 104.1,
+        "median_1yr_pct": 28,
+        "best_1yr": 28,
+        "worst_1yr": 7,
+        "contributing_count": 2,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "CELH",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "PG_2018",
+          "similarity": 0.903,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "AMZN_2008",
+          "similarity": 0.901,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "HD_2011",
+          "similarity": 0.88,
+          "era_bucket": "2010-2012 (post-crisis recovery)",
+          "same_sector": false
+        },
+        {
+          "match_key": "CAT_2015",
+          "similarity": 0.874,
+          "era_bucket": "2013-2015 (mid-cycle expansion)",
+          "same_sector": false
+        },
+        {
+          "match_key": "META_2022",
+          "similarity": 0.834,
+          "era_bucket": "2021-2022 (post-COVID + correction)",
+          "same_sector": false
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 89.4,
+        "weighted_3yr_pct": 139.5,
+        "weighted_5yr_pct": 196.6,
+        "median_1yr_pct": 35,
+        "best_1yr": 195,
+        "worst_1yr": 28,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "CELH",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": false,
+        "tag_filter": null
+      },
+      "matches": [
+        {
+          "match_key": "PG_2018",
+          "similarity": 0.903,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        },
+        {
+          "match_key": "AMZN_2008",
+          "similarity": 0.901,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "T_2017",
+          "similarity": 0.892,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": false
+        },
+        {
+          "match_key": "AAPL_2008",
+          "similarity": 0.888,
+          "era_bucket": "2008-2009 (financial crisis)",
+          "same_sector": false
+        },
+        {
+          "match_key": "KO_2016",
+          "similarity": 0.885,
+          "era_bucket": "2016-2018 (late-cycle growth)",
+          "same_sector": true
+        }
+      ],
+      "agg": {
+        "weighted_1yr_pct": 62.7,
+        "weighted_3yr_pct": 102.7,
+        "weighted_5yr_pct": 166.0,
+        "median_1yr_pct": 28,
+        "best_1yr": 162,
+        "worst_1yr": -20,
+        "contributing_count": 5,
+        "missing_count": 0
+      }
+    },
+    {
+      "ticker": "CELH",
+      "opts": {
+        "sector_filter": "any",
+        "dedupe_eras": true,
+        "tag_filter": "bubble-era"
+      },
+      "matches": [
+        {
+          "match_key": "CSCO_1999",
+          "similarity": 0.773,
           "era_bucket": "1999-2001 (dot-com peak)",
           "same_sector": false
         }

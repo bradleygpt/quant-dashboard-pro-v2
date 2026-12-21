@@ -7,6 +7,13 @@ import { computeRisk } from "../src/lib/risk.ts";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const dataDir = join(here, "..", "public", "data");
+// Inputs pinned beside the references (2026-12-21): the Python references were computed from
+// exactly these rows/series (parity/build_parity_fixtures.py in quant-dashboard-pro), so the check
+// compares the two implementations on identical data however old they are. Falls back to the
+// latest bake's public/data only when the pinned file is absent.
+import { existsSync } from "node:fs";
+const pinnedPath = join(here, "parity_inputs.json");
+const pinned: any = existsSync(pinnedPath) ? JSON.parse(readFileSync(pinnedPath, "utf8")) : null;
 const oracle = JSON.parse(readFileSync(join(here, "risk_oracle.json"), "utf8"));
 
 let exact = 0, near = 0, fails = 0; const msgs: string[] = [];
@@ -20,7 +27,7 @@ const cmp = (label: string, a: number | null, b: number | null) => {
 };
 
 for (const [t, exp] of Object.entries<any>(oracle)) {
-  const closes = JSON.parse(readFileSync(join(dataDir, "prices", `${t}.json`), "utf8")).close;
+  const closes = pinned?.prices?.[t] ?? JSON.parse(readFileSync(join(dataDir, "prices", `${t}.json`), "utf8")).close;
   const g = computeRisk(closes)!;
   cmp(`${t}.cagr`, g.cagr_pct, exp.cagr_pct);
   cmp(`${t}.sharpe`, g.sharpe, exp.sharpe);

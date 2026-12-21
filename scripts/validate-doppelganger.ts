@@ -8,9 +8,16 @@ import { findDoppelgangers, aggregateForwardReturns, type DoppelDB } from "../sr
 const here = dirname(fileURLToPath(import.meta.url));
 const dataDir = join(here, "..", "public", "data");
 const J = (p: string) => JSON.parse(readFileSync(p, "utf8"));
+// Inputs pinned beside the references (2026-12-21): the Python references were computed from
+// exactly these rows/series (parity/build_parity_fixtures.py in quant-dashboard-pro), so the check
+// compares the two implementations on identical data however old they are. Falls back to the
+// latest bake's public/data only when the pinned file is absent.
+import { existsSync } from "node:fs";
+const pinnedPath = join(here, "parity_inputs.json");
+const pinned: any = existsSync(pinnedPath) ? JSON.parse(readFileSync(pinnedPath, "utf8")) : null;
 const oracle = J(join(here, "doppelganger_oracle.json"));
-const db = J(join(dataDir, "doppelganger.json")) as DoppelDB;
-const uni = J(join(dataDir, "universe_floor0.json"));
+const db = (pinned?.doppelganger_db ?? J(join(dataDir, "doppelganger.json"))) as DoppelDB;
+const uni = pinned?.universe?.["0"] ?? J(join(dataDir, "universe_floor0.json"));
 const byTicker = new Map<string, any>(uni.rows.map((r: any) => [r.ticker, { ...r, composite: r.byPreset.equal.c, rating: r.byPreset.equal.r }]));
 
 let exact = 0, fails = 0; const msgs: string[] = [];

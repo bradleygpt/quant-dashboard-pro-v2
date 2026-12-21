@@ -65,7 +65,8 @@ export function analyzePortfolio(
     const r = byTicker.get(tk);
     if (r) {
       nScored++;
-      // in scored_df.index -> "stock" branch (ETFs included)
+      // in scored_df.index -> the scored branch. A fund there is typed "etf" (no stock score,
+      // and it does not dilute the stock averages; portfolio.py does the same since 2026-12-21).
       // Null price -> market_value NaN -> null (pandas skipna), NOT coalesced to 0.
       const price = r.price;
       const mv = price == null ? null : h.shares * price;
@@ -76,7 +77,7 @@ export function analyzePortfolio(
       positions.push({
         ticker: tk, name: r.name, shares: h.shares, price: r.price, market_value: mv,
         cost_basis: cb, gain_pct: cb && cb > 0 && price != null ? (price - cb) / cb * 100 : null,
-        sector: r.sector, type: "stock", composite: r.composite,
+        sector: r.sector, type: r.sector === "ETF" ? "etf" : "stock", composite: r.composite,
         rating: r.rating ?? (r.sector === "ETF" ? "N/A (ETF)" : NOT_RATED), weight: null, pillars,
       });
       continue;
@@ -87,8 +88,9 @@ export function analyzePortfolio(
       const price = raw.price;
       const mv = price == null ? null : h.shares * price;
       const cb = h.cost_basis;
-      const pillars: Record<string, number> = {};
-      for (const p of PILLARS) pillars[p] = 0;
+      // not scored at this floor: its pillars are missing, never 0
+      const pillars: Record<string, number | null> = {};
+      for (const p of PILLARS) pillars[p] = null;
       positions.push({
         ticker: tk, name: tk, shares: h.shares, price: raw.price, market_value: mv,
         cost_basis: cb, gain_pct: cb && cb > 0 && price != null ? (price - cb) / cb * 100 : null,
@@ -108,10 +110,12 @@ export function analyzePortfolio(
   for (const p of positions) p.weight = p.market_value == null || total <= 0 ? null : p.market_value / total;
 
   const stocks = positions.filter((p) => p.type === "stock");
-  const stocksW = stocks.reduce((a, p) => a + (p.weight ?? 0), 0);
-  // numerator skips null composite (pandas skipna); denominator = all non-null stock weights
-  const wcNum = stocks.reduce((a, p) => a + (p.weight != null && p.composite != null ? p.weight * p.composite : 0), 0);
-  const weightedCompositeRaw = stocks.length && stocksW > 0 ? wcNum / stocksW : 0;
+  // over the stocks that have a composite: a stock without one (not rated, or not scored at
+  // this floor) is left out of both sides, never counted as 0 (2026-12-21)
+  const rated = stocks.filter((p) => p.weight != null && p.composite != null);
+  const ratedW = rated.reduce((a, p) => a + p.weight!, 0);
+  const wcNum = rated.reduce((a, p) => a + p.weight! * p.composite!, 0);
+  const weightedCompositeRaw = ratedW > 0 ? wcNum / ratedW : 0;
   const etfW = positions.filter((p) => p.type === "etf").reduce((a, p) => a + (p.weight ?? 0), 0);
   const stockW = 1 - etfW;
 

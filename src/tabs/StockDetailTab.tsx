@@ -13,6 +13,7 @@ import type { TickerDetail, PriceSeries } from "../lib/types";
 import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, ReferenceLine, CartesianGrid, RadarChart, PolarGrid, PolarAngleAxis, Radar, BarChart, Bar, Cell, ComposedChart } from "recharts";
 import { computeRisk } from "../lib/risk";
 import { NOT_RATED } from "../lib/scoring";
+import { FundGradeDetail } from "../components/FundGrade";
 import type { ViewRow } from "../store";
 import { useLiveData } from "../lib/live";
 import { ASSET, BRASS, ENTITY, INK, LINE, SEM, SURFACE, alpha } from "../theme";
@@ -603,11 +604,8 @@ export default function StockDetailTab() {
 function MissingData({ row }: { row: ViewRow }) {
   if (row.sector === "ETF") {
     return (
-      <Card title="Fund" sub="The stock model does not grade funds">
-        <p className="text-sm text-ink-3">
-          {row.ticker} is a fund, so it gets no stock pillar grades, quant score, rating, fair value or buy point.
-          Fund-level views are on the ETF tab.
-        </p>
+      <Card title={row.indexGrade ? "Fund: grade of the underlying index" : "Fund"} sub="The stock model does not grade funds">
+        <FundGradeDetail ticker={row.ticker} row={row} />
       </Card>
     );
   }

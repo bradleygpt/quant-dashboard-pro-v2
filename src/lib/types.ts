@@ -96,6 +96,34 @@ export interface Row {
   // few inputs to grade. A stock missing a weighted pillar has a null composite, "Not rated".
   missing?: Record<string, string[]>;
   ungraded?: string[];
+  // Funds only (bakes from 2026-12-21). What a fund holds when the stock model cannot grade it
+  // (e.g. "Bitcoin fund"), or "3x leveraged Nasdaq-100 fund" for an index-graded fund.
+  fundKind?: string;
+  // TQQQ, SPXL, SOXL: the grade of the index the fund tracks, never a grade of the fund.
+  indexGrade?: IndexGrade;
+}
+
+export interface IndexGrade {
+  index: string;
+  label: string;
+  composite: number;
+  grade: string;
+  pillars: Record<string, number | null>;
+  grades: Record<string, string | null>;
+  leverage: number;
+  dailyReset: boolean;
+  realizedVol1y: number | null; // the FUND's realized one-year volatility (decimal)
+  weighting: "index" | "equal";
+  nConstituents: number;
+  nRated: number;
+  coverage: number; // share of index weight with a rated stock
+  notInUniverse: number;
+  notRated: number;
+  source: string;
+  issuer: string;
+  asOf: string | null;
+  stale: boolean;
+  model: string;
 }
 
 export interface UniverseFile {

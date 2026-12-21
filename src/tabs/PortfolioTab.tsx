@@ -1,4 +1,5 @@
 import { tooltipProps } from "../components/ChartFrame";
+import { FundGradeCell } from "../components/FundGrade";
 import { useEffect, useMemo, useState } from "react";
 import { useStore } from "../store";
 import { Card, Metric, RatingBadge, TH, TD } from "../components/ui";
@@ -80,9 +81,12 @@ export default function PortfolioTab() {
     { key: "weight", header: "Weight", align: "right", sortValue: (p) => p.weight, render: (p) => p.weight == null ? "—" : fmtPct(p.weight * 100) },
     { key: "gain", header: "Gain", align: "right", sortValue: (p) => p.gain_pct,
       render: (p) => <span style={{ color: p.gain_pct == null ? INK.mute : p.gain_pct >= 0 ? SEM.pos : SEM.neg }}>{p.gain_pct == null ? "—" : fmtPct(p.gain_pct, 1, true)}</span> },
-    { key: "rating", header: "Rating", sortValue: (p) => RATING_RANK[p.rating] ?? 0, render: (p) => <RatingBadge rating={p.rating} /> },
+    { key: "rating", header: "Rating", sortValue: (p) => RATING_RANK[p.rating] ?? 0, render: (p) => {
+        // a fund gets no stock rating: show its index grade (with leverage and volatility) or what it holds
+        const r = byTicker.get(p.ticker);
+        return r?.sector === "ETF" ? <FundGradeCell row={r} /> : <RatingBadge rating={p.rating} />; } },
     { key: "remove", header: "", sortable: false, render: (p) => <button onClick={() => setHoldings(holdings.filter((h) => h.ticker !== p.ticker))} className="text-xs text-mute hover:text-red-400">remove</button> },
-  ], [goToDetail, holdings, setHoldings]);
+  ], [goToDetail, holdings, setHoldings, byTicker]);
 
   const add = () => {
     const t = tk.trim().toUpperCase(); const s = parseFloat(sh);

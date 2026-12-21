@@ -1,4 +1,6 @@
 import { tooltipProps } from "../components/ChartFrame";
+import { FundGradeCell } from "../components/FundGrade";
+import type { IndexGrade } from "../lib/types";
 import { useEffect, useMemo, useState } from "react";
 import { useStore, type ViewRow } from "../store";
 import { Card, Metric, Pill, RatingBadge, Spinner, Unavailable } from "../components/ui";
@@ -248,7 +250,7 @@ function useLookthrough(): LTData | null {
   return d;
 }
 
-type EtfRow = { ticker: string; name: string; price: number | null; aumB: number | null; composite: number | null; lt_score: number | null; coverage: number; inUniverse: boolean; rating?: string; assetClass?: string; ratingOk: boolean; note?: string };
+type EtfRow = { ticker: string; name: string; price: number | null; aumB: number | null; composite: number | null; lt_score: number | null; coverage: number; inUniverse: boolean; rating?: string; assetClass?: string; ratingOk: boolean; note?: string; indexGrade?: IndexGrade; fundKind?: string };
 
 function UniverseTable({ rows, goToDetail }: { rows: ViewRow[]; goToDetail: (t: string) => void }) {
   const lt = useLookthrough();
@@ -268,6 +270,7 @@ function UniverseTable({ rows, goToDetail }: { rows: ViewRow[]; goToDetail: (t: 
         lt_score: e?.lt_score ?? null, coverage: e?.coverage ?? 0,
         inUniverse: !!u, rating: u?.rating ?? undefined,
         assetClass: e?.asset_class, ratingOk: e?.rating_ok ?? (e?.lt_score != null), note: e?.note,
+        indexGrade: u?.indexGrade, fundKind: u?.fundKind,
       };
     });
   }, [lt, rows, uniMap]);
@@ -299,6 +302,7 @@ function UniverseTable({ rows, goToDetail }: { rows: ViewRow[]; goToDetail: (t: 
             r.assetClass === "crypto" ? "N/A (crypto)" :
             r.assetClass === "intl_equity" ? "insuff. (intl)" : "insuff. cov"}</span>
         : <span title={r.note ?? `${Math.round(r.coverage * 100)}% of weight mapped to scored stocks`}><span className="font-semibold text-link">{r.lt_score.toFixed(2)}</span><span className="ml-1 text-[10px] text-mute">{Math.round(r.coverage * 100)}%</span></span> },
+    { key: "index", header: "Index grade", sortValue: (r) => r.indexGrade?.composite ?? -1, render: (r) => <FundGradeCell row={r} /> },
     { key: "composite", header: "Stock-model", align: "right", sortValue: (r) => r.composite ?? -1, render: (r) => r.composite == null ? <span className="text-dim">—</span> : <span className="text-ink-3">{r.composite.toFixed(2)}</span> },
     { key: "rating", header: "Rating", sortValue: (r) => RATING_RANK[relRating.get(r.ticker) ?? r.rating ?? ""] ?? 0, render: (r) => {
         const rt = relRating.get(r.ticker) ?? r.rating;
