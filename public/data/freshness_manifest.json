@@ -2,10 +2,9 @@
   "sources": {
     "macro_forecasts": {
       "source": "macro_forecasts.build_macro_forecasts \u2014 FRED SEP (Release 326) + World Bank GEP + IMF WEO live; bank house views curated",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "forecasters": [
         "Federal Reserve (SEP)",
-        "IMF (WEO)",
         "Wells Fargo Inv. Institute",
         "Fannie Mae (ESR)",
         "KPMG Economics",
@@ -15,91 +14,98 @@
         "Yardeni Research",
         "Vanguard (VEMO)"
       ],
-      "n_live": 2,
+      "n_live": 1,
       "consumed_by": "Macro Outlook tab (consensus panel + FOMC dot plot)",
       "check_status": "ok"
     },
     "earnings_reviews": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "system_status": {
       "source": "bake.py system_status block (live PPI, mlpred effective_date, US session snapshot)",
-      "as_of": "2026-12-21",
-      "ppi": "43.6 ELEVATED (live PPI, as-of 2026-12-21)",
+      "as_of": "2026-12-22",
+      "ppi": "43.6 ELEVATED (live PPI, as-of 2026-12-22)",
       "consumed_by": "TRI-STAR landing (LandingDemoTab)",
       "check_status": "ok"
     },
     "universe_floor0": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "universe_floor1": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "universe_floor10": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "quarterly": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "snapshots": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "quant_backtest": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "doppelganger": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "etf": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "market_static": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "pundits": {
       "source": "bake.py vintage pass",
-      "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
       "check_status": "ok"
     },
     "help": {
       "source": "bake.py vintage pass",
+      "as_of": "2026-12-22",
+      "generated_at": "2026-12-22T01:09:30",
+      "check_status": "ok"
+    },
+    "regime_timeseries": {
+      "source": "quant-historical regime_classifications.parquet (ML regime classifier)",
       "as_of": "2026-12-21",
-      "generated_at": "2026-12-21T22:51:32",
+      "n_segments": 84,
+      "consumed_by": "regime history; its strategy-page consumers were retired 2026-12-17",
       "check_status": "ok"
     }
   },
-  "generated_at": "2026-12-21T22:51:32",
+  "generated_at": "2026-12-22T01:09:30",
   "blob": {
     "version": "20261222T061008Z",
     "published_at": "2026-12-22T06:10:11+00:00",

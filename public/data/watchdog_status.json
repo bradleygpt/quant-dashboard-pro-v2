@@ -1,13 +1,30 @@
 {
   "ok": false,
-  "checked_at": "2026-12-18T13:00:25.326218",
+  "checked_at": "2026-12-22T00:30:18.392416",
   "alerts": [
+    {
+      "kind": "lapsed_layer",
+      "layer": "web",
+      "source": "meta.json",
+      "age_sessions": 2.0,
+      "budget_sessions": 1.5,
+      "age_days": 2.7
+    },
+    {
+      "kind": "delivery_stall",
+      "source": "web repo public/data",
+      "last_commit": "2026-12-19T08:32:02-05:00",
+      "age_hours": 64.0,
+      "budget_hours": 48
+    },
     {
       "kind": "job_failed_flag",
       "source": "ops/heartbeats/v3_refresh_trigger_FAILED.json"
     }
   ],
   "notify": {
-    "suppressed": "--no-notify"
+    "toast": "skipped: BurntToast not installed",
+    "email": "sent to bmhartnett1990@gmail.com",
+    "notified_at": "2026-12-22T00:30:20"
   }
 }
