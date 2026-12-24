@@ -1,6 +1,6 @@
 {
   "ok": false,
-  "checked_at": "2026-12-22T00:30:18.392416",
+  "checked_at": "2026-12-24T00:30:29.023708",
   "alerts": [
     {
       "kind": "lapsed_layer",
@@ -8,23 +8,27 @@
       "source": "meta.json",
       "age_sessions": 2.0,
       "budget_sessions": 1.5,
-      "age_days": 2.7
+      "age_days": 2.0
     },
     {
-      "kind": "delivery_stall",
-      "source": "web repo public/data",
-      "last_commit": "2026-12-19T08:32:02-05:00",
-      "age_hours": 64.0,
-      "budget_hours": 48
-    },
-    {
-      "kind": "job_failed_flag",
-      "source": "ops/heartbeats/v3_refresh_trigger_FAILED.json"
+      "kind": "nightly_not_pass",
+      "layer": "nightly",
+      "source": "mlpred_v7_data/reports/health/heartbeat.log",
+      "verdict": "STALE",
+      "at": "2026-12-23T05:16:21.589217+00:00",
+      "session": "2026-12-22",
+      "last_pass": "2026-12-21",
+      "note": "nothing is published after a night that does not PASS; see that night's ops/daily_refresh_*.log",
+      "failing_steps": [],
+      "stale_layers": [
+        "price_universe"
+      ],
+      "inference_date": "2026-12-21"
     }
   ],
   "notify": {
     "toast": "skipped: BurntToast not installed",
     "email": "sent to bmhartnett1990@gmail.com",
-    "notified_at": "2026-12-22T00:30:20"
+    "notified_at": "2026-12-24T00:30:31"
   }
 }
