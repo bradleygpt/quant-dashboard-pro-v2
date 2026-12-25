@@ -1,7 +1,7 @@
 {
   "bake": {
     "fresh": true,
-    "at": "2026-12-24T20:56:29"
+    "at": "2026-12-25T01:24:37"
   },
   "engines": {
     "return": {
@@ -14,42 +14,18 @@
     "level": "ELEVATED"
   },
   "watchdog": {
-    "ok": false,
-    "alerts": [
-      {
-        "kind": "lapsed_layer",
-        "layer": "web",
-        "source": "meta.json",
-        "age_sessions": 2.0,
-        "budget_sessions": 1.5,
-        "age_days": 2.0
-      },
-      {
-        "kind": "nightly_not_pass",
-        "layer": "nightly",
-        "source": "mlpred_v7_data/reports/health/heartbeat.log",
-        "verdict": "STALE",
-        "at": "2026-12-23T05:16:21.589217+00:00",
-        "session": "2026-12-22",
-        "last_pass": "2026-12-21",
-        "note": "nothing is published after a night that does not PASS; see that night's ops/daily_refresh_*.log",
-        "failing_steps": [],
-        "stale_layers": [
-          "price_universe"
-        ],
-        "inference_date": "2026-12-21"
-      }
-    ],
-    "checked_at": "2026-12-24T00:30:29.023708"
+    "ok": true,
+    "alerts": [],
+    "checked_at": "2026-12-25T00:30:21.626391"
   },
   "market": {
-    "state": "rth"
+    "state": "closed"
   },
   "_meta": {
-    "ppi_as_of": "2026-12-24",
+    "ppi_as_of": "2026-12-25",
     "ppi_breadth_pct": 43.2,
-    "return_as_of_source": "published system_status.json (this bake has no predictions CSV)",
-    "watchdog_source": "published",
+    "return_as_of_source": "predictions CSV",
+    "watchdog_source": "output",
     "source": "PPI computed live (SPY/VIX/VVIX + baked-universe breadth); mlpred effective_date; US session snapshot"
   }
 }
