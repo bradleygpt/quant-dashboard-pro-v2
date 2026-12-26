@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-26",
   "model": "qwen2.5:7b",
-  "summary": "The market exhibits a cautious posture, with a slight risk-off sentiment reflected in the dominant hold and sell ratings, though the communication services, basic materials, and utilities sectors show relative strength. Valuation pressures are mild, with a median fair-value premium of -5.8%, suggesting modest undervaluation. This backdrop implies a potential rotation towards defensive sectors, while momentum leaders like MRNA, SNDK, MU, MXL, and IRDM suggest continued focus on tech and semiconductor stocks.",
+  "summary": "",
   "stats": {
-    "n": 1290,
+    "n": 1232,
     "buy_tier_pct": 2,
     "rating_dist": {
-      "Strong Buy+": 11,
-      "Strong Buy": 10,
-      "Buy": 4,
-      "Hold": 1093,
-      "Sell": 152,
-      "Strong Sell": 20
+      "Strong Buy+": 10,
+      "Strong Buy": 12,
+      "Buy": 3,
+      "Hold": 1015,
+      "Sell": 154,
+      "Strong Sell": 38
     },
-    "median_fv_premium_pct": -5.8,
+    "median_fv_premium_pct": -4.6,
     "strongest_sectors": [
-      "Communication Services (6.98)",
-      "Basic Materials (6.96)",
-      "Utilities (6.96)"
+      "Real Estate (7.05)",
+      "Utilities (7.01)",
+      "Energy (6.96)"
     ],
     "weakest_sectors": [
-      "Technology (6.91)",
-      "Industrials (6.92)",
-      "Consumer Cyclical (6.92)"
+      "Communication Services (6.89)",
+      "Healthcare (6.91)",
+      "Financial Services (6.91)"
     ],
     "momentum_leaders": [
       "MRNA",
       "SNDK",
-      "MU",
       "MXL",
-      "IRDM"
+      "PANW",
+      "INSW"
     ]
   }
 }
