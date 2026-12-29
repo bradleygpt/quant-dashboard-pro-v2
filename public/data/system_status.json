@@ -1,7 +1,7 @@
 {
   "bake": {
     "fresh": true,
-    "at": "2026-12-29T13:02:47"
+    "at": "2026-12-29T22:01:47"
   },
   "engines": {
     "return": {
@@ -10,8 +10,8 @@
     }
   },
   "ppi": {
-    "score": 44.4,
-    "level": "ELEVATED"
+    "score": 35.6,
+    "level": "MODERATE"
   },
   "watchdog": {
     "ok": false,
@@ -35,11 +35,11 @@
     "checked_at": "2026-12-29T00:30:43.179187"
   },
   "market": {
-    "state": "pre"
+    "state": "after"
   },
   "_meta": {
     "ppi_as_of": "2026-12-29",
-    "ppi_breadth_pct": 42.5,
+    "ppi_breadth_pct": 41.3,
     "return_as_of_source": "published system_status.json (this bake has no predictions CSV)",
     "watchdog_source": "published",
     "source": "PPI computed live (SPY/VIX/VVIX + baked-universe breadth); mlpred effective_date; US session snapshot"
