@@ -101,47 +101,47 @@
   },
   "generated_at": "2026-12-29T22:01:48",
   "blob": {
-    "version": "20261229T064702Z",
-    "published_at": "2026-12-29T06:47:03+00:00",
-    "base_url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@ba6de32b60699fa424c8a31372dbb4209dd30519/data",
-    "commit_sha": "ba6de32b60699fa424c8a31372dbb4209dd30519",
+    "version": "20261230T064610Z",
+    "published_at": "2026-12-30T06:46:13+00:00",
+    "base_url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@b13cb4b027412e8be055201db0bb165fe5430229/data",
+    "commit_sha": "b13cb4b027412e8be055201db0bb165fe5430229",
     "manifest_key": "_manifest/version_manifest.json",
     "files": {
       "earnings_reviews.json": {
         "key": "earnings_reviews.json",
-        "sha256": "50119f4ae7e8ab1bec6101ecd0855e88503b8b4f418c8cc3f16a9ebe83d01a9a",
+        "sha256": "de258eafcf0561f03ad4dc5c9c81cac3cb9eb05ac2157a95fb91a948f2eeefff",
         "bytes": 6176191,
-        "as_of": "2026-12-29"
+        "as_of": "2026-12-30"
       },
       "universe_floor0.json": {
         "key": "universe_floor0.json",
-        "sha256": "e4c4a353bbf274e2379a0ad4a8e19662a5c714ebd2e1b325686ff0359b51e802",
-        "bytes": 1860641,
-        "as_of": "2026-12-29"
+        "sha256": "68c92f50e6f937516ccc8644f6a1d9984798dea79f0358b63e2276e23abdc005",
+        "bytes": 1862640,
+        "as_of": "2026-12-30"
       },
       "universe_floor1.json": {
         "key": "universe_floor1.json",
-        "sha256": "a86204576e4293a44503b3eaa10c04de008bc5deb67b56fd2dc68dc1a160419d",
-        "bytes": 1731900,
-        "as_of": "2026-12-29"
+        "sha256": "f8082f1a08b765d816cd7e47b6568612f7433b5c86662cd07d694c7f8c7583b7",
+        "bytes": 1732092,
+        "as_of": "2026-12-30"
       },
       "universe_floor10.json": {
         "key": "universe_floor10.json",
-        "sha256": "05a768e88eae3415645517119cca8c7e4f9132bda9da7f299b25aa8327fe718f",
-        "bytes": 873089,
-        "as_of": "2026-12-29"
+        "sha256": "f46d22e167fa7898f70fe7de04e4909afaba9f518b93cc7b69906746f5eec0ae",
+        "bytes": 869713,
+        "as_of": "2026-12-30"
       },
       "mlpred.json": {
         "key": "mlpred.json",
-        "sha256": "1ce470c80de32b2af7bb9b1c4a2e1531221e389b31624903bd234687a218d7e7",
-        "bytes": 1334770,
-        "as_of": "2026-12-29"
+        "sha256": "b5a4abfba67e59b5fc1728d227c51fe2cd078d6006349d53be0aa11b66bae94d",
+        "bytes": 1341248,
+        "as_of": "2026-12-30"
       },
       "quarterly.json": {
         "key": "quarterly.json",
-        "sha256": "387a4bff2d97c5b98d885971da6e719a4e7270c7b3fed3b0d783161c15181f0e",
+        "sha256": "a243c5a7320223852f81ff8a01c89dc09d179b609704625386f63daa6a2a10d3",
         "bytes": 3910890,
-        "as_of": "2026-12-29"
+        "as_of": "2026-12-30"
       },
       "correlations_cache.json": {
         "key": "correlations_cache.json",
@@ -157,9 +157,9 @@
       },
       "earnings_quality.json": {
         "key": "earnings_quality.json",
-        "sha256": "834db96e3591af1307a2b7daad075b4a379ba47707ec0fa1d29de04dadee8f42",
+        "sha256": "a78cdc6c8675f0e8b59cfd856c4fee7a25c304948d0f68453a5bcbccb16ec114",
         "bytes": 341591,
-        "as_of": "2026-12-29"
+        "as_of": "2026-12-30"
       }
     },
     "dirs": [
@@ -170,18 +170,18 @@
     "dir_stats": {
       "detail_timeseries": {
         "files": 1312,
-        "bytes": 394508115,
-        "as_of": "2026-12-29"
+        "bytes": 394511977,
+        "as_of": "2026-12-30"
       },
       "detail": {
         "files": 3409,
-        "bytes": 22695338,
-        "as_of": "2026-12-29"
+        "bytes": 22696335,
+        "as_of": "2026-12-30"
       },
       "prices": {
         "files": 1302,
-        "bytes": 7471081,
-        "as_of": "2026-12-29"
+        "bytes": 7471056,
+        "as_of": "2026-12-30"
       }
     }
   }
