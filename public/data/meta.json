@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T12:08:18Z",
-  "source_commit": "a21ca75",
+  "generated_at": "2026-12-30T21:39:24Z",
+  "source_commit": "b9297ea",
   "default_preset": "equal",
   "default_floor": 0,
   "floors": [
@@ -449,8 +449,8 @@
     },
     "1": {
       "floor": 1,
-      "n_total": 1234,
-      "n_stocks": 1166,
+      "n_total": 1230,
+      "n_stocks": 1162,
       "n_etf": 68,
       "sectors": [
         "Basic Materials",
