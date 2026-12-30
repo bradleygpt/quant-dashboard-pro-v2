@@ -1,26 +1,5 @@
 {
-  "ok": false,
-  "checked_at": "2026-12-29T00:30:43.179187",
-  "alerts": [
-    {
-      "kind": "lapsed_layer",
-      "layer": "web",
-      "source": "meta.json",
-      "age_sessions": 2.0,
-      "budget_sessions": 1.5,
-      "age_days": 2.7
-    },
-    {
-      "kind": "delivery_stall",
-      "source": "web repo public/data",
-      "last_commit": "2026-12-26T08:31:39-05:00",
-      "age_hours": 64.0,
-      "budget_hours": 48
-    }
-  ],
-  "notify": {
-    "toast": "skipped: BurntToast not installed",
-    "email": "sent to bmhartnett1990@gmail.com",
-    "notified_at": "2026-12-29T00:30:45"
-  }
+  "ok": true,
+  "checked_at": "2026-12-30T00:30:35.716741",
+  "alerts": []
 }

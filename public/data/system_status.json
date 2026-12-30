@@ -1,7 +1,7 @@
 {
   "bake": {
     "fresh": true,
-    "at": "2026-12-29T22:01:47"
+    "at": "2026-12-30T01:56:22"
   },
   "engines": {
     "return": {
@@ -14,34 +14,18 @@
     "level": "MODERATE"
   },
   "watchdog": {
-    "ok": false,
-    "alerts": [
-      {
-        "kind": "lapsed_layer",
-        "layer": "web",
-        "source": "meta.json",
-        "age_sessions": 2.0,
-        "budget_sessions": 1.5,
-        "age_days": 2.7
-      },
-      {
-        "kind": "delivery_stall",
-        "source": "web repo public/data",
-        "last_commit": "2026-12-26T08:31:39-05:00",
-        "age_hours": 64.0,
-        "budget_hours": 48
-      }
-    ],
-    "checked_at": "2026-12-29T00:30:43.179187"
+    "ok": true,
+    "alerts": [],
+    "checked_at": "2026-12-30T00:30:35.716741"
   },
   "market": {
-    "state": "after"
+    "state": "closed"
   },
   "_meta": {
-    "ppi_as_of": "2026-12-29",
+    "ppi_as_of": "2026-12-30",
     "ppi_breadth_pct": 41.3,
-    "return_as_of_source": "published system_status.json (this bake has no predictions CSV)",
-    "watchdog_source": "published",
+    "return_as_of_source": "predictions CSV",
+    "watchdog_source": "output",
     "source": "PPI computed live (SPY/VIX/VVIX + baked-universe breadth); mlpred effective_date; US session snapshot"
   }
 }
