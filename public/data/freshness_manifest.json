@@ -101,33 +101,33 @@
   },
   "generated_at": "2026-12-30T21:44:26",
   "blob": {
-    "version": "20261231T064647Z",
-    "published_at": "2026-12-31T06:46:51+00:00",
-    "base_url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@79100f52a0ad74cac0cf50f587dccbc0244dd2a6/data",
-    "commit_sha": "79100f52a0ad74cac0cf50f587dccbc0244dd2a6",
+    "version": "20261231T065727Z",
+    "published_at": "2026-12-31T06:57:30+00:00",
+    "base_url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@b5cf08b29d256f2561189be72908473d11c1673b/data",
+    "commit_sha": "b5cf08b29d256f2561189be72908473d11c1673b",
     "manifest_key": "_manifest/version_manifest.json",
     "files": {
       "earnings_reviews.json": {
         "key": "earnings_reviews.json",
-        "sha256": "e99af102ef3be732959673a44e8c80e326caed55523a707f7bcefaf350a97ff0",
+        "sha256": "17d2f9be1008c89bb3bdb7e0adc3fecee66f773300d6ccd2daa0bc5df3cb8197",
         "bytes": 6176191,
         "as_of": "2026-12-31"
       },
       "universe_floor0.json": {
         "key": "universe_floor0.json",
-        "sha256": "eb17d5079e68fdabd707ac37eed7052c338b45ddb0786f73e3e46b1fe7c3de18",
+        "sha256": "684d5a0d5de22a3642fac32c74e6147539d455b96f3bd325cbd06bcbf59eb33d",
         "bytes": 1865261,
         "as_of": "2026-12-31"
       },
       "universe_floor1.json": {
         "key": "universe_floor1.json",
-        "sha256": "951c3d8529f5f447465d07b2e9eb5b0fa5ef7f582f9898ab555f8dc55b93f8dd",
+        "sha256": "b194da857e60e96558ec6e3973bc3ec5b5fa9fece79a6067ad67a7fb8a1c040e",
         "bytes": 1729300,
         "as_of": "2026-12-31"
       },
       "universe_floor10.json": {
         "key": "universe_floor10.json",
-        "sha256": "42aa49d74d2210725752f3bcb59f9f50442e3ce42c8b6759946b99d828c6bc17",
+        "sha256": "4c1f792b2eb9f0c3899eb2f5191c643b6d673ddbb68948012b75a7b9dbb80b20",
         "bytes": 870780,
         "as_of": "2026-12-31"
       },
@@ -139,7 +139,7 @@
       },
       "quarterly.json": {
         "key": "quarterly.json",
-        "sha256": "7bd3fa18299b3735b1f78340ab0df882e2cfc41db2c125f473663098b99dcd58",
+        "sha256": "968d8d1a2fae25e7659d3ebe3e50dd451175a784cc7d01221b093814ebfe06f9",
         "bytes": 3910894,
         "as_of": "2026-12-31"
       },
