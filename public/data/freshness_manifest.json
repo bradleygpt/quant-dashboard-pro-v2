@@ -22,84 +22,84 @@
     "earnings_reviews": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "system_status": {
       "source": "bake.py system_status block (live PPI, mlpred effective_date, US session snapshot)",
       "as_of": "2026-12-31",
-      "ppi": "41.5 ELEVATED (live PPI, as-of 2026-12-31)",
+      "ppi": "41.6 ELEVATED (live PPI, as-of 2026-12-31)",
       "consumed_by": "TRI-STAR landing (LandingDemoTab)",
       "check_status": "ok"
     },
     "universe_floor0": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "universe_floor1": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "universe_floor10": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "quarterly": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "snapshots": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "quant_backtest": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "doppelganger": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "etf": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "market_static": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "pundits": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     },
     "help": {
       "source": "bake.py vintage pass",
       "as_of": "2026-12-31",
-      "generated_at": "2026-12-31T12:42:59",
+      "generated_at": "2026-12-31T21:38:20",
       "check_status": "ok"
     }
   },
-  "generated_at": "2026-12-31T12:42:59",
+  "generated_at": "2026-12-31T21:38:20",
   "blob": {
     "version": "20261231T065727Z",
     "published_at": "2026-12-31T06:57:30+00:00",
