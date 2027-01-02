@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-26",
+  "generated_at": "2027-01-02",
   "model": "qwen2.5:7b",
   "summary": "",
   "stats": {
     "n": 1232,
     "buy_tier_pct": 2,
     "rating_dist": {
-      "Strong Buy+": 10,
+      "Strong Buy+": 12,
       "Strong Buy": 12,
-      "Buy": 3,
-      "Hold": 1015,
-      "Sell": 154,
-      "Strong Sell": 38
+      "Buy": 1,
+      "Hold": 1019,
+      "Sell": 148,
+      "Strong Sell": 40
     },
-    "median_fv_premium_pct": -4.6,
+    "median_fv_premium_pct": -5.7,
     "strongest_sectors": [
       "Real Estate (7.05)",
       "Utilities (7.01)",
-      "Energy (6.96)"
+      "Energy (6.97)"
     ],
     "weakest_sectors": [
-      "Communication Services (6.89)",
-      "Healthcare (6.91)",
+      "Communication Services (6.88)",
+      "Healthcare (6.9)",
       "Financial Services (6.91)"
     ],
     "momentum_leaders": [
       "MRNA",
-      "SNDK",
-      "MXL",
+      "INSW",
       "PANW",
-      "INSW"
+      "ATEN",
+      "FTNT"
     ]
   }
 }
